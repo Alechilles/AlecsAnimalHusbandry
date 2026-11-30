@@ -24,3 +24,6 @@ Common/NPC/Beast/Hyena/Models/Empty.png
 tmp
 .superpowers
 Common/NPC/AnimalHusbandry/Dragon_Frost/Models/Texture.png
+
+# Blockbench sources must not ship in the pack
+Common/**/*.bbmodel
