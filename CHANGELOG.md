@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.1 - Shearing Fix - 2026-11-30
+
+Supports Hytale 0.6.7 and later in Update 6, and Hytale 0.7. Requires Alec's Tamework `>=5.10.0 <6.0`.
+
+- Fixed tamed Skrill and Desert Chickens not dropping anything when sheared. Crude Shears work on them again.
+
 ## 4.3.0 - Companion Inspect - 2026-11-10
 
 - Requires Alec's Tamework! 5.10.0 or newer.
