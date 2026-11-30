@@ -34,6 +34,9 @@
     "IsHarvestable": true,
     "HarvestDropList": "Drop_Skrill_Harvest",
     "HarvestInteractionContext": "Shear",
+    "HarvestInteractionRequiredItems": [
+      "Tool_Shears_Basic"
+    ],
     "HarvestParticles": "Impact_Feathers_Black",
     "HarvestSound": "SFX_Chicken_Alerted",
     "HarvestTimeout": [
