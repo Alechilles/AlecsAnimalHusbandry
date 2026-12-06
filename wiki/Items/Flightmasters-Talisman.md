@@ -59,4 +59,4 @@ The Frost Dragon adds two talisman abilities. In the default key layout, use `E`
 
 Related pages: [Mountable Mobs Reference](/mod/alecs-animal-husbandry/mountable-mobs-reference) | [Commands and Controls](/mod/alecs-animal-husbandry/commands-and-controls)
 
-> [Screenshot Placeholder: Frost Dragon rider holding the Flightmaster's Talisman, with the avatar-flight control hints visible]
+> [Screenshot Placeholder: Frost Dragon rider holding the Flightmaster's Talisman, with the mounted-flight control hints visible]
