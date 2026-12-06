@@ -10,8 +10,9 @@ Husbandry interaction configs.
 
 ## Install
 
-Install this pack with Alec's Animal Husbandry! 2.1.9 or later and Alec's
-Tamework! 3.4.0 or later. Restart the game or server after installation.
+Install this pack with Alec's Animal Husbandry! 4.3.1 or later (4.x) and Alec's
+Tamework! 5.10.0 or later (5.x on Hytale 0.7, 6.x on Hytale 0.8). Restart the
+game or server after installation.
 
 Put the ZIP in `Hytale/UserData/Mods`. Hytale does not scan the `UserData`
 root for mods or asset packs.
@@ -19,7 +20,9 @@ root for mods or asset packs.
 Run `/patchwork status` to confirm that all three `AH_MountOnF` definitions
 applied.
 
-Validated in Hytale 0.6.3 with Alec's Animal Husbandry! 2.1.9, Alec's
+Boot-checked on Hytale 0.7.7 and 0.8.0-pre.8 with Alec's Animal Husbandry!
+4.3.1. In-game input checks were last done on Hytale 0.6.3 with Alec's Animal
+Husbandry! 2.1.9, Alec's
 Tamework! 3.4.1, and Patchwork 1.4.1.
 
 The frost dragon still needs a Flightmaster's Talisman for mounting. Its
