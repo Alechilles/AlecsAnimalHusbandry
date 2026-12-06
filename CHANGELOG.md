@@ -5,6 +5,7 @@
 Supports Hytale 0.7 and Hytale 0.8 (Update 8). Requires Alec's Tamework `>=5.10.0 <7.0.0`: Tamework 5.x on Hytale 0.7, Tamework 6.x on Hytale 0.8. Hytale 0.6 is no longer supported.
 
 - On Hytale 0.8, the Rhino Toad and Magma Rhino Toad headbutts deal damage, and the knockback of their tongue attacks and of Cave Rex, Fen Stalker, Snapdragon and Void Dragon minion attacks works as it does on Hytale 0.7.
+- Hytale 0.8 seats a rider on a point in the mount's model. The pack adds that point to the 24 rideable animal models that lack it, by shipping its own copy of each vanilla model. A pack that replaces the same models will conflict.
 
 ## 4.3.1 - Shearing Fix - 2026-11-30
 
