@@ -6,6 +6,7 @@ Needs Hytale 0.8 (Update 8) and Alec's Tamework `>=6.0.0 <7.0.0`. Animal Husband
 
 - Flying a Fire, Frost or Void Dragon uses Tamework's mounted flight: you ride the real dragon instead of turning into it, with a follow camera and rebindable flight keys. Hold the Flightmaster's Talisman when you mount.
 - The Rhino Toad and Magma Rhino Toad headbutts deal damage on Hytale 0.8, and the knockback of their tongue attacks and of Cave Rex, Fen Stalker, Snapdragon and Void Dragon minion attacks works as it did on Hytale 0.7.
+- Attack knockback uses Hytale 0.8's knockback types. A target in front of the attacker is pushed as before; one off to the side can be pushed a little differently.
 - Hytale 0.8 seats a rider on a point in the mount's model. The pack adds that point to the 24 rideable animal models that lack it, by shipping its own copy of each vanilla model. A pack that replaces the same models will conflict.
 
 ## 4.3.1 - Shearing Fix - 2026-11-30
