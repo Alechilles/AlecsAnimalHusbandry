@@ -10,9 +10,9 @@ Husbandry interaction configs.
 
 ## Install
 
-Install this pack with Alec's Animal Husbandry! 4.3.1 or later (4.x) and Alec's
-Tamework! 5.10.0 or later (5.x on Hytale 0.7, 6.x on Hytale 0.8). Restart the
-game or server after installation.
+Install this pack with Alec's Animal Husbandry! 4.3.1 or later (4.x on Hytale
+0.7, 5.x on Hytale 0.8) and Alec's Tamework! 5.10.0 or later (5.x on Hytale
+0.7, 6.x on Hytale 0.8). Restart the game or server after installation.
 
 Put the ZIP in `Hytale/UserData/Mods`. Hytale does not scan the `UserData`
 root for mods or asset packs.
