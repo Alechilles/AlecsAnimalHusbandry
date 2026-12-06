@@ -48,10 +48,9 @@
             },
             "DamageEffects": {
               "Knockback": {
-                "Type": "Directional",
-                "Force": 1,
-                "RelativeX": 0,
-                "RelativeZ": 0.5,
+                "Type": "Angled",
+                "Force": 1.5,
+                "Angle": 180,
                 "VelocityY": 1,
                 "VelocityType": "Set"
               }
@@ -72,8 +71,8 @@
             },
             "DamageEffects": {
               "Knockback": {
-                "Type": "Directional",
-                "Force": -10
+                "Type": "Radial",
+                "Force": 10
               }
             }
           }

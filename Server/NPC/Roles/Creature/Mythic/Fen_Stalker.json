@@ -67,10 +67,9 @@
             },
             "DamageEffects": {
               "Knockback": {
-                "Type": "Directional",
-                "Force": 0.5,
-                "RelativeX": -5,
-                "RelativeZ": -5,
+                "Type": "Angled",
+                "Force": 3.2,
+                "Angle": 51,
                 "VelocityY": 5
               },
               "WorldSoundEventId": "SFX_Fen_Stalker_Attack_Swipe"
