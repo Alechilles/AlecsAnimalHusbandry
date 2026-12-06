@@ -12,9 +12,9 @@ Parent: [Start Here](/mod/alecs-animal-husbandry/start-here) | [Home](/mod/alecs
 
 ## Required Mods
 - [Alec's Animal Husbandry!](https://www.curseforge.com/hytale/mods/alecs-animal-husbandry)
-- [Alec's Tamework!](https://www.curseforge.com/hytale/mods/alecs-tamework) `>=5.0.0 <6.0`
+- [Alec's Tamework!](https://www.curseforge.com/hytale/mods/alecs-tamework) `>=5.10.0 <7.0.0` (5.x on Hytale 0.7, 6.x on Hytale 0.8)
 
-Animal Husbandry 4.0.0 requires Hytale `>=0.6.7 <0.7.0`.
+Animal Husbandry runs on Hytale 0.7 and 0.8 (`>=0.7.0 <0.9.0`, including the 0.8.0 pre-releases).
 
 Alec's Nametags and Alec's Coops are optional companion mods.
 
