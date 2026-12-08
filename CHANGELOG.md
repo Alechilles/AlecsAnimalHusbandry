@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 5.0.0 - Update 8 and Mounted Flight - 2026-12-08
 
 Needs Hytale 0.8 (Update 8) and Alec's Tamework `>=6.0.0 <7.0.0`. Animal Husbandry 4.3.1 stays the version for Hytale 0.7.
 
