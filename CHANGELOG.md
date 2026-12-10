@@ -1,5 +1,10 @@
 # Changelog
 
+## 5.0.1 - Full Release for Update 8 - 2026-12-10
+
+No changes from 5.0.0, which was a beta on CurseForge until Hytale 0.8 left pre-release. Use it with Tamework 6.0.1,
+which fixes breeding cooldowns starting when no baby was born.
+
 ## 5.0.0 - Update 8 and Mounted Flight - 2026-12-08
 
 Needs Hytale 0.8 (Update 8) and Alec's Tamework `>=6.0.0 <7.0.0`. Animal Husbandry 4.3.1 stays the version for Hytale 0.7.
