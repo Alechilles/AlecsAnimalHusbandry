@@ -9,9 +9,9 @@
   "DamageEffects": {
     "WorldSoundEventId": "SFX_Unarmed_Impact",
     "Knockback": {
-      "Force": 3,
-      "RelativeX": 0,
-      "RelativeZ": 1,
+      "Type": "Angled",
+      "Force": 6,
+      "Angle": 180,
       "VelocityY": 1
     }
   }

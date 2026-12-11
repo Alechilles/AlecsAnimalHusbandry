@@ -1,0 +1,209 @@
+{
+  "Model": "NPC/AnimalHusbandry/Dragon_Frost/Models/Model_MountedFlight.blockymodel",
+  "Texture": "NPC/Elemental/Dragon_Frost/Models/Texture.png",
+  "EyeHeight": 3.5,
+  "HitBox": {
+    "Max": {
+      "X": 1.5,
+      "Y": 4,
+      "Z": 1.5
+    },
+    "Min": {
+      "X": -1.5,
+      "Y": 0,
+      "Z": -1.5
+    }
+  },
+  "MinScale": 0.25,
+  "MaxScale": 1.0,
+  "Camera": {
+    "Pitch": {
+      "AngleRange": {
+        "Max": 60,
+        "Min": -45
+      },
+      "TargetNodes": [
+        "Head"
+      ]
+    },
+    "Yaw": {
+      "TargetNodes": [
+        "Head"
+      ]
+    }
+  },
+  "AnimationSets": {
+    "Idle": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Idle.blockyanim",
+          "Speed": 1
+        }
+      ]
+    },
+    "Walk": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Walk.blockyanim",
+          "SoundEventId": "SFX_Rex_Walk"
+        }
+      ]
+    },
+    "Run": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Run.blockyanim",
+          "SoundEventId": "SFX_Rex_Walk"
+        }
+      ]
+    },
+    "Crouch": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Launch.blockyanim",
+          "BlendingDuration": 0.4,
+          "Looping": true
+        }
+      ]
+    },
+    "Jump": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Jump.blockyanim",
+          "BlendingDuration": 0.2,
+          "Looping": false,
+          "Speed": 0.75
+        }
+      ]
+    },
+    "JumpWalk": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Jump.blockyanim",
+          "BlendingDuration": 0.2,
+          "Looping": false,
+          "Speed": 0.75
+        }
+      ]
+    },
+    "JumpRun": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Jump.blockyanim",
+          "BlendingDuration": 0.2,
+          "Looping": false,
+          "Speed": 0.75
+        }
+      ]
+    },
+    "Fall": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Fall.blockyanim",
+          "BlendingDuration": 0.4
+        }
+      ]
+    },
+    "FlyIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Fly_Idle.blockyanim",
+          "BlendingDuration": 0.2,
+          "Speed": 1.5
+        }
+      ]
+    },
+    "Fly": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Fly.blockyanim",
+          "BlendingDuration": 0.4
+        }
+      ]
+    },
+    "FlyFast": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Glide.blockyanim",
+          "BlendingDuration": 0.4,
+          "SoundEventId": "SFX_Tamework_MountedFlight_Fast_Flight_Loop"
+        }
+      ]
+    },
+    "IcyWind": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Icy_Wind.blockyanim",
+          "BlendingDuration": 0.4,
+          "Looping": false
+        }
+      ]
+    },
+    "BoostUp": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Boost_Up.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false
+        }
+      ]
+    },
+    "BoostForward": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Boost_Forward.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false
+        }
+      ]
+    },
+    "Hurt": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Hurt.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false
+        }
+      ]
+    },
+    "Death": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Death.blockyanim",
+          "Looping": false
+        }
+      ]
+    },
+    "Sleep": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Sleep.blockyanim",
+          "SoundEventId": "SFX_Dragon_Sleep"
+        }
+      ]
+    },
+    "Swim": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Walk.blockyanim"
+        }
+      ]
+    },
+    "SwimIdle": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Idle.blockyanim"
+        }
+      ]
+    },
+    "Sprint": {
+      "Animations": [
+        {
+          "Animation": "NPC/AnimalHusbandry/Dragon_Frost/Animations/MountedFlight/Run.blockyanim",
+          "Speed": 1.2
+        }
+      ]
+    }
+  },
+  "Icon": "Icons/ModelsGenerated/Dragon_Frost.png"
+}

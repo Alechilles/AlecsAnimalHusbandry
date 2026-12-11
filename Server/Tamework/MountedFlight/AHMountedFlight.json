@@ -1,0 +1,52 @@
+{
+  "Parent": "Tamework_Mounted_Flight_Default",
+  "Enabled": true,
+  "Priority": 100,
+  "Model": {
+    "ApplyModel": true,
+    "ModelId": "AH_Dragon_Frost_MountedFlight"
+  },
+  "Vfx": {
+    "LaunchChargeMinScale": 4.875,
+    "LaunchChargeMaxScale": 8.625,
+    "LaunchCancelScale": 5.25,
+    "LaunchReleasePartialScale": 5.625,
+    "LaunchReleaseMidScale": 7.5,
+    "LaunchReleaseFullScale": 9.0
+  },
+  "CombatAbilities": {
+    "Ability2": {
+      "RootInteraction": "Root_NPC_AH_Dragon_Frost_Mounted_Frost_Bolt",
+      "Glyph": "ICE",
+      "GlyphTexturePath": "AlecsAnimalHusbandry/MountedFlightIcons/FrostBolt.png",
+      "CooldownSeconds": 10.0
+    },
+    "Ability3": {
+      "RootInteraction": "Root_NPC_AH_Dragon_Frost_Mounted_Freezing_Breath",
+      "Glyph": "FROST",
+      "GlyphTexturePath": "AlecsAnimalHusbandry/MountedFlightIcons/FrostBreath.png",
+      "CooldownSeconds": 15.0
+    }
+  },
+  "Trails": {
+    "Enabled": true,
+    "LaunchRootInteraction": "Root_AH_Dragon_Frost_MountedFlight_Trails_Launch",
+    "FlapRootInteraction": "Root_AH_Dragon_Frost_MountedFlight_Trails_Flap",
+    "BoostRootInteraction": "Root_AH_Dragon_Frost_MountedFlight_Trails_Boost",
+    "FastGlideRootInteraction": "Root_AH_Dragon_Frost_MountedFlight_Trails_Fast_Glide",
+    "FastGlideStartSpeedRatio": 0.92,
+    "FastGlideStopSpeedRatio": 0.86
+  },
+  "Audio": {
+    "IdleFlightFlapSoundEvent": "SFX_Tamework_MountedFlight_Wing_Flap_Footstep",
+    "IdleFlightFlapIntervalMs": 889.0,
+    "FlightFlapSoundEvent": "SFX_Tamework_MountedFlight_Wing_Flap_Footstep",
+    "FlightFlapIntervalMs": 1333.0
+  },
+  "RiderVisual": {
+    "ShowRider": true,
+    "SeatOffsetX": 0.0,
+    "SeatOffsetY": 1.35,
+    "SeatOffsetZ": -0.25
+  }
+}

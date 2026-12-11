@@ -197,12 +197,12 @@ $foodThoughtSpawnerPath = "Server/Particles/AnimalHusbandry/Dragon_Frost/Spawner
 $foodThoughtTexturePath = "Common/Particles/AnimalHusbandry/Thoughts/IceEssenceThought.png"
 $boltPaths = @(
     "Server/Item/Interactions/NPCs/AnimalHusbandry/Dragon_Frost/AH_Dragon_Frost_Frost_Bolt.json",
-    "Server/Item/Interactions/NPCs/AnimalHusbandry/Dragon_Frost/AH_Dragon_Frost_Avatar_Frost_Bolt.json"
+    "Server/Item/Interactions/NPCs/AnimalHusbandry/Dragon_Frost/AH_Dragon_Frost_Mounted_Frost_Bolt.json"
 )
 $breathPaths = @(
     "Server/Item/Interactions/NPCs/AnimalHusbandry/Dragon_Frost/AH_Dragon_Frost_Freezing_Breath.json",
     "Server/Item/Interactions/NPCs/AnimalHusbandry/Dragon_Frost/AH_Dragon_Frost_Flying_Freezing_Breath.json",
-    "Server/Item/Interactions/NPCs/AnimalHusbandry/Dragon_Frost/AH_Dragon_Frost_Avatar_Freezing_Breath.json"
+    "Server/Item/Interactions/NPCs/AnimalHusbandry/Dragon_Frost/AH_Dragon_Frost_Mounted_Freezing_Breath.json"
 )
 $particleSystemPath = "Server/Particles/AnimalHusbandry/Dragon_Frost/AH_Dragon_Frost_Freezing_Breath.particlesystem"
 $spawnerPaths = @(
@@ -211,8 +211,8 @@ $spawnerPaths = @(
 )
 $breathRoarSoundPath = "Server/Audio/SoundEvents/SFX/NPC/Mythic/Dragon_Frost/SFX_AH_Dragon_Frost_Breath_Roar.json"
 $boltLaunchSoundPath = "Server/Audio/SoundEvents/SFX/NPC/Mythic/Dragon_Frost/SFX_AH_Dragon_Frost_Frost_Bolt_Launch.json"
-$breathRoarAudioPath = "Common/Sounds/AnimalHusbandry/Dragon_Frost/Avatar_Flame_Breath_Roar.ogg"
-$boltLaunchAudioPath = "Common/Sounds/AnimalHusbandry/Dragon_Frost/Avatar_Fireball_Launch.ogg"
+$breathRoarAudioPath = "Common/Sounds/AnimalHusbandry/Dragon_Frost/Mounted_Flame_Breath_Roar.ogg"
+$boltLaunchAudioPath = "Common/Sounds/AnimalHusbandry/Dragon_Frost/Mounted_Fireball_Launch.ogg"
 $sourceEffectPath = "Server/Entity/Effects/Status/AnimalHusbandry/AH_Dragon_Frost_Freezing_Breath_Source.json"
 
 $wildRole = Read-JsonAsset $wildRolePath
@@ -251,9 +251,9 @@ $standardModel = Read-JsonCandidate "standard Frost Dragon model" @(
     "Server/Models/AnimalHusbandry/AH_Dragon_Frost.blockymodel",
     "Common/NPC/AnimalHusbandry/Dragon_Frost/Models/Model.blockymodel"
 )
-$avatarModel = Read-JsonCandidate "AvatarFlight Frost Dragon model" @(
-    "Server/Models/AnimalHusbandry/AH_Dragon_Frost_AvatarFlight.blockymodel",
-    "Common/NPC/AnimalHusbandry/Dragon_Frost/Models/Model_AvatarFlight.blockymodel"
+$flightModel = Read-JsonCandidate "MountedFlight Frost Dragon model" @(
+    "Server/Models/AnimalHusbandry/AH_Dragon_Frost_MountedFlight.blockymodel",
+    "Common/NPC/AnimalHusbandry/Dragon_Frost/Models/Model_MountedFlight.blockymodel"
 )
 
 if ($null -ne $wildRole) {
@@ -299,7 +299,7 @@ if ($null -ne $food) {
 
 foreach ($model in @(
     [pscustomobject]@{ Label = "standard"; Value = $standardModel },
-    [pscustomobject]@{ Label = "AvatarFlight"; Value = $avatarModel }
+    [pscustomobject]@{ Label = "MountedFlight"; Value = $flightModel }
 )) {
     if ($null -eq $model.Value) {
         continue
@@ -340,7 +340,7 @@ foreach ($path in $boltPaths) {
         Add-Failure "$path LaunchPositionOffset.Y must be lower than the old 2.25 origin (actual: $y)"
     }
     if ($z -ge 0) {
-        Add-Failure "$path LaunchPositionOffset.Z must be negative/forward in AvatarFlight coordinates (actual: $z)"
+        Add-Failure "$path LaunchPositionOffset.Z must be negative/forward in MountedFlight coordinates (actual: $z)"
     }
 
     $worldSounds = @(Get-JsonPropertyEntries $interaction "WorldSoundEventId" | ForEach-Object { $_.Value })
@@ -425,7 +425,7 @@ foreach ($path in $breathPaths) {
         if ($openingType -ne "Simple" -or $openingRunTime -ne 0.5 -or
             $refreshType -ne "ApplyEffect" -or $refreshEffectId -ne $sourceEffectId -or
             $firstSelectorIndex -lt 2) {
-            Add-Failure "$path Avatar damage branch must apply $sourceEffectId immediately after the opening 0.5-second delay before the first Selector"
+            Add-Failure "$path Mounted damage branch must apply $sourceEffectId immediately after the opening 0.5-second delay before the first Selector"
         }
     }
 
@@ -492,10 +492,10 @@ foreach ($path in $spawnerPaths) {
 }
 
 if ($null -ne $breathRoarSound) {
-    Assert-ExactSingle (Get-PropertyValue $breathRoarSound.Layers[0] "Files") "Sounds/AnimalHusbandry/Dragon_Frost/Avatar_Flame_Breath_Roar.ogg" "$breathRoarSoundPath Layers[0].Files"
+    Assert-ExactSingle (Get-PropertyValue $breathRoarSound.Layers[0] "Files") "Sounds/AnimalHusbandry/Dragon_Frost/Mounted_Flame_Breath_Roar.ogg" "$breathRoarSoundPath Layers[0].Files"
 }
 if ($null -ne $boltLaunchSound) {
-    Assert-ExactSingle (Get-PropertyValue $boltLaunchSound.Layers[0] "Files") "Sounds/AnimalHusbandry/Dragon_Frost/Avatar_Fireball_Launch.ogg" "$boltLaunchSoundPath Layers[0].Files"
+    Assert-ExactSingle (Get-PropertyValue $boltLaunchSound.Layers[0] "Files") "Sounds/AnimalHusbandry/Dragon_Frost/Mounted_Fireball_Launch.ogg" "$boltLaunchSoundPath Layers[0].Files"
 }
 
 if ($null -ne $sourceEffect) {
