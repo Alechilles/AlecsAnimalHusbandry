@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Duck",
     "FlightFormation": "Chevron",
     "MaxSpeed": 6,
     "FlightCruiseRelativeSpeed": 0.6666667,
@@ -30,7 +31,7 @@
       "Tw_Feed_Herbivore",
       "Tw_Feed_Carnivore"
     ],
-    "IsMemory": false,
+    "IsMemory": true,
     "MaxHealth": 25,
     "MemoriesCategory": "Avian",
     "NameTranslationKey": {

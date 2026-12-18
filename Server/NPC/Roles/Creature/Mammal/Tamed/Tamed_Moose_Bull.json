@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Moose_Bull",
     "MountMovementConfig": "AH_Mount_Moose_Bull",
     "Appearance": "Moose_Bull",
     "NeedsSeekConsumeStartDistance": 2.5,
@@ -17,7 +18,7 @@
     "AttackWhenStartled": true,
     "Attack": "Root_NPC_Attack_Melee",
     "ProduceItem": "Ingredient_Poop",
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Livestock",
     "_InteractionVars": {
       "Melee_Start": {

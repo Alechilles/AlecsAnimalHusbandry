@@ -44,6 +44,7 @@
     }
   },
   "Modify": {
+    "MemoriesNameOverride": "Bear_Grizzly",
     "MountMovementConfig": "AH_Mount_Bear_Grizzly",
     "Appearance": {
       "Compute": "Appearance"
@@ -132,7 +133,7 @@
       3,
       4
     ],
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Predator",
     "_InteractionVars": {
       "Swipe_Left_Damage": {

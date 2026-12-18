@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Vulture",
     "IndependentFlightRoaming": true,
     "KettleEnabled": true,
     "FlightFormation": "Loose",
@@ -30,7 +31,7 @@
     "FoodGeneric": [
       "Tw_Feed_Carnivore"
     ],
-    "IsMemory": false,
+    "IsMemory": true,
     "MaxHealth": 61,
     "MemoriesCategory": "Avian",
     "NameTranslationKey": {

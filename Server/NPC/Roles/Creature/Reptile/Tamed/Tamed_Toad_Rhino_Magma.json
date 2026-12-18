@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Toad_Rhino_Magma",
     "DeathParticles": "Effect_Death_Flames",
     "Appearance": "Toad_Rhino_Magma",
     "NeedsSeekConsumeStartDistance": 2.25,
@@ -32,7 +33,7 @@
     "_CombatConfig": {
       "EntityEffects": ["Immunity_Fire"]
     },
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Reptile",
     "_InteractionVars": {
       "Tongue_Damage": {

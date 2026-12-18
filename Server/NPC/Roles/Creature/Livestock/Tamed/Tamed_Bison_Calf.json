@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "NeedsSeekConsumeStartDistance": 1.85,
     "NeedsSeekConsumeMaintainMaxDistance": 1.6,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.6],
@@ -24,7 +25,7 @@
     "AlertedRange": 18,
     "AlertedActionRange": 4,
     "AbsoluteDetectionRange": 2,
-    "IsMemory": false,
+    "IsMemory": true,
     "PetAnimation": "Moo",
     "MemoriesNameOverride": "Bison_Calf",
     "NameTranslationKey": {

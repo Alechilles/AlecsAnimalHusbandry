@@ -1,12 +1,13 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Spark_Living",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.4],
     "Appearance": "Spark_Living",
     "DropList": "Drop_Spark_Living",
     "MaxHealth": 61,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Elemental",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

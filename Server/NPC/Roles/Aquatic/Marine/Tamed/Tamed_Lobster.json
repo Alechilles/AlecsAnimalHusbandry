@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Lobster",
     "MountMovementConfig": "AH_Mount_Lobster",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
@@ -10,7 +11,7 @@
     "FlockArray": ["Tamed_Lobster"],
     "DropList": "Drop_Lobster",
     "MaxHealth": 61,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Freshwater",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Frog_Orange",
     "NeedsSeekConsumeStartDistance": 1.5,
     "NeedsSeekConsumeMaintainMaxDistance": 1.25,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.25],
@@ -11,7 +12,7 @@
     "DropList": "Drop_Frog_Orange",
     "MaxHealth": 15,
     "MaxSpeed": 9,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Critter",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

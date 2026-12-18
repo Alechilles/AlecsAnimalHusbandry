@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.4],
@@ -26,7 +27,7 @@
     "AbsoluteDetectionRange": 2,
     "AttackWhenStartled": true,
     "Attack": "Root_NPC_Attack_Melee",
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Camel_Calf",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

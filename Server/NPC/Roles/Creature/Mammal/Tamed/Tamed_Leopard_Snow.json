@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Leopard_Snow",
     "MountMovementConfig": "AH_Mount_Leopard_Snow",
     "NeedsSeekConsumeStartDistance": 2,
     "NeedsSeekConsumeMaintainMaxDistance": 1.75,
@@ -16,7 +17,7 @@
     "HearingRange": 12,
     "AbsoluteDetectionRange": 2,
     "AlertedRange": 18,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Predator",
     "AlertedTime": [
       3,

@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Fox_Arctic",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.4],
@@ -49,7 +50,7 @@
       12
     ],
     "TimidDuringDay": true,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Predator",
     "_InteractionVars": {
       "Melee_Start": {

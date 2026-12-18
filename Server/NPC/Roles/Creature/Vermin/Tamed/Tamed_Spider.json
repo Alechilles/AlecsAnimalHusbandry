@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Spider",
     "MountMovementConfig": "AH_Mount_Spider",
     "NeedsSeekConsumeStartDistance": 1.85,
     "NeedsSeekConsumeMaintainMaxDistance": 1.6,
@@ -51,7 +52,7 @@
     "TimidDuringDay": false,
     "DayFlavorAnimation": "Prey",
     "NightFlavorAnimation": "Prey",
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Critter",
     "_InteractionVars": {
       "Melee_Start": {

@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Hyena",
     "NeedsSeekConsumeStartDistance": 2,
     "NeedsSeekConsumeMaintainMaxDistance": 1.75,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.75],
@@ -18,7 +19,7 @@
     "AbsoluteDetectionRange": 2,
     "AlertedRange": 18,
     "ChanceToBeAlertedWhenFlockAlerted": 70,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Predator",
     "AlertedTime": [
       2,

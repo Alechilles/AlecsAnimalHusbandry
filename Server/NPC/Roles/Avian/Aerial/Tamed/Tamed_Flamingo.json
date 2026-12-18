@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Flamingo",
     "NeedsSeekConsumeStartDistance": 1.85,
     "NeedsSeekConsumeMaintainMaxDistance": 1.6,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.6],
@@ -10,7 +11,7 @@
     "DropList": "Drop_Flamingo",
     "MaxHealth": 49,
     "WanderRadius": 7,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Avian",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

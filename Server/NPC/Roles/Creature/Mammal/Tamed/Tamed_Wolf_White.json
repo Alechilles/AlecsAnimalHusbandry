@@ -2,6 +2,8 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "IsMemory": true,
+    "MemoriesCategory": "Predator",
     "MountMovementConfig": "AH_Mount_Wolf_White",
     "Appearance": "Tamed_Wolf_White",
     "NeedsSeekConsumeStartDistance": 2,

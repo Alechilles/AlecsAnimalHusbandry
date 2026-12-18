@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "ProduceItem": "Food_Egg",
     "ProduceTimeout": ["PT36H", "PT48H"],
     "NeedsSeekConsumeStartDistance": 1.85,
@@ -43,7 +44,7 @@
       "PT11H",
       "PT14H"
     ],
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Skrill",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

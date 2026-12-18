@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "NeedsSeekConsumeStartDistance": 1.85,
     "NeedsSeekConsumeMaintainMaxDistance": 1.6,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.6],
@@ -29,7 +30,7 @@
     "AlertedActionRange": 4,
     "AbsoluteDetectionRange": 2,
     "IsHarvestable": false,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Pig_Wild",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

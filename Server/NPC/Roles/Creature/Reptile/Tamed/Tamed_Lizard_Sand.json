@@ -1,12 +1,13 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Lizard_Sand",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.4],
     "DropList": "Drop_Lizard_Sand",
     "Appearance": "Lizard_Sand",
     "MaxHealth": 103,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Reptile",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

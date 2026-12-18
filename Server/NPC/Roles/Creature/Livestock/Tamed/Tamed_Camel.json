@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "MountMovementConfig": "AH_Mount_Camel",
     "Appearance": "Camel",
     "NeedsSeekConsumeStartDistance": 2.25,
@@ -36,7 +37,7 @@
     "MountAnchorX": 0,
     "MountAnchorY": 2.25,
     "MountAnchorZ": 0.2,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Camel",
     "_InteractionVars": {
       "Melee_Start": {

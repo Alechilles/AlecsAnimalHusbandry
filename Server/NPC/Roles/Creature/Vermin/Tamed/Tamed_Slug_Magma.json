@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Slug_Magma",
     "DeathParticles": "Effect_Death_Flames",
     "NeedsSeekConsumeStartDistance": 1.5,
     "NeedsSeekConsumeMaintainMaxDistance": 1.25,
@@ -35,7 +36,7 @@
     "_CombatConfig": {
       "EntityEffects": ["Immunity_Fire"]
     },
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Critter",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

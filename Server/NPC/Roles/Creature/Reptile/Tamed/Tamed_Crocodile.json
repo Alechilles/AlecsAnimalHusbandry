@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Crocodile",
     "MountMovementConfig": "AH_Mount_Crocodile",
     "Appearance": "Crocodile",
     "NeedsSeekConsumeStartDistance": 2.5,
@@ -25,7 +26,7 @@
     "TimidDuringDay": false,
     "AlwaysSleepAtNight": false,
     "MaxHealth": 145,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Reptile",
     "_InteractionVars": {
       "Melee_Start": {

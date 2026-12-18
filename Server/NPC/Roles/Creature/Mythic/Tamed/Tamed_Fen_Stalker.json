@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Fen_Stalker",
     "NeedsSeekConsumeStartDistance": 2.25,
     "NeedsSeekConsumeMaintainMaxDistance": 2,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 2],
@@ -14,7 +15,7 @@
     "MaxSpeed": 10,
     "Attack": "Root_NPC_Attack_Melee",
     "MaxHealth": 74,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Reptile",
     "_InteractionVars": {
       "Melee_Start": {

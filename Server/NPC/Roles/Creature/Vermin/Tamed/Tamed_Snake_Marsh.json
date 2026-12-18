@@ -20,6 +20,7 @@
     }
   },
   "Modify": {
+    "MemoriesNameOverride": "Snake_Marsh",
     "NeedsSeekConsumeStartDistance": 1.85,
     "NeedsSeekConsumeMaintainMaxDistance": 1.6,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.6],
@@ -63,7 +64,7 @@
     "DayTimeNapWeight": 0,
     "TimidDuringDay": false,
     "DayFlavorAnimation": "Alerted",
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Critter",
     "_InteractionVars": {
       "Melee_Start": {

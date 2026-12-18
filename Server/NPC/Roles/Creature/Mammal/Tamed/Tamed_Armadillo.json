@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Armadillo",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.4],
@@ -11,7 +12,7 @@
     "DropList": "Drop_Armadillo",
     "MaxHealth": 103,
     "ViewRange": 10,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Livestock",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"
