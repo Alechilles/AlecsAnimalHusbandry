@@ -2,6 +2,10 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator",
   "Parameters": {
+    "MemoriesCategory": {
+      "Value": "Critter",
+      "Description": "The category of the memory."
+    },
     "ViewRange": {
       "Value": 16,
       "Description": "The range from which the target will be seen."
@@ -160,7 +164,9 @@
     "DayFlavorAnimation": "Prey",
     "NightFlavorAnimation": "Prey",
     "IsMemory": true,
-    "MemoriesCategory": "Critter",
+    "MemoriesCategory": {
+      "Compute": "MemoriesCategory"
+    },
     "_InteractionVars": {
       "Melee_Start": {
         "Interactions": [
