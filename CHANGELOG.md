@@ -3,7 +3,8 @@
 ## Unreleased
 
 - Memories: the Fire Dragon, Arctic Fox and Raccoon have icons, and the Raccoon now has an entry. With Celly's Baby Animals, the Tetrabird Chick, Flamingo Chick, Fox Cub and Arctic Fox Cub have icons too.
-- Memories: a tamed dragon records the same memory as the wild one, and a flocking Pigeon records the Pigeon memory, instead of separate entries with no icon.
+- Memories: a tamed animal records the same memory as its wild kind, so an animal you only ever meet tamed (hatched, bred or bought) still fills its entry. Tamed animals add no entries of their own.
+- Memories: dragons and flocking Pigeons use the normal Fire Dragon, Frost Dragon, Void Dragon and Pigeon entries instead of separate entries with no icon. A dragon memory recorded before this update has to be recorded again.
 
 ## 5.0.1 - Full Release for Update 8 - 2026-12-10
 
