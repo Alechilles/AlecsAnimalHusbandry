@@ -35,6 +35,10 @@
       "Value": "Other",
       "Description": "Defines the category of the memory"
     },
+    "MemoriesNameOverride": {
+      "Value": "",
+      "Description": "Overrides the memory name if set"
+    },
     "NameTranslationKey": {
       "Value": "server.npcRoles.Template.name",
       "Description": "Translation key for NPC name display"
@@ -102,6 +106,7 @@
     "MaxSpeed": { "Compute": "MaxSpeed" },
     "IsMemory": { "Compute": "IsMemory" },
     "MemoriesCategory": { "Compute": "MemoriesCategory" },
+    "MemoriesNameOverride": { "Compute": "MemoriesNameOverride" },
     "NameTranslationKey": { "Compute": "NameTranslationKey" },
     "AttractiveItemSet": { "Compute": "AttractiveItemSet" },
     "AttractiveItemSetParticles": { "Compute": "AttractiveItemSetParticles" },
