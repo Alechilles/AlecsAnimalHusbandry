@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.4],
@@ -25,7 +26,7 @@
     "AlertedActionRange": 6,
     "AbsoluteDetectionRange": 2.5,
     "Timid": true,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Turkey",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

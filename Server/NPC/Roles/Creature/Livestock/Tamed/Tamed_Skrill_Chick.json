@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "NeedsSeekConsumeStartDistance": 1.5,
     "NeedsSeekConsumeMaintainMaxDistance": 1.25,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.25],
@@ -29,7 +30,7 @@
     "AlertedActionRange": 4,
     "AbsoluteDetectionRange": 1,
     "Timid": true,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Skrill_Chick",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

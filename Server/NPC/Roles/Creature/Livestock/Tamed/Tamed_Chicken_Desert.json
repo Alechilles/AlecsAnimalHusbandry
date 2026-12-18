@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "NeedsSeekConsumeStartDistance": 1.5,
     "NeedsSeekConsumeMaintainMaxDistance": 1.25,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.25],
@@ -47,7 +48,7 @@
       "PT14H"
     ],
     "BreathesInWater": true,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Chicken_Desert",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

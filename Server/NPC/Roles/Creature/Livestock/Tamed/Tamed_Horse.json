@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "MountMovementConfig": "AH_Mount_Horse",
     "Appearance": "Horse",
     "NeedsSeekConsumeStartDistance": 2.25,
@@ -36,7 +37,7 @@
     "MountAnchorX": 0,
     "MountAnchorY": 1.6,
     "MountAnchorZ": 0,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Horse",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

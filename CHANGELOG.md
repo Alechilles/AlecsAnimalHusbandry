@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.0.2 - Memory Book Fixes - 2026-12-17
+
+- Memories: the Fire Dragon, Arctic Fox and Raccoon have icons, and the Raccoon now has an entry. With Celly's Baby Animals, the Tetrabird Chick, Flamingo Chick, Fox Cub and Arctic Fox Cub have icons too.
+- Memories: a tamed animal records the same memory as its wild kind, so an animal you only ever meet tamed (hatched, bred or bought) still fills its entry. Tamed animals add no entries of their own.
+- Memories: dragons and flocking Pigeons use the normal Fire Dragon, Frost Dragon, Void Dragon and Pigeon entries instead of separate entries with no icon. A dragon memory recorded before this update has to be recorded again.
+- Memories: the Void Dragon's spawned minions no longer make the vanilla Void Spawn memory unlock by standing near one (it needs a kill again), and the Cave Spider is back in the Predator category.
+
 ## 5.0.1 - Full Release for Update 8 - 2026-12-10
 
 No changes from 5.0.0, which was a beta on CurseForge until Hytale 0.8 left pre-release. Use it with Tamework 6.0.1,

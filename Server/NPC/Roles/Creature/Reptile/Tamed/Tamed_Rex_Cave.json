@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Rex_Cave",
     "MountMovementConfig": "AH_Mount_Rex_Cave",
     "Appearance": "Rex_Cave",
     "NeedsSeekConsumeStartDistance": 3,
@@ -43,7 +44,7 @@
     ],
     "AlwaysSleepAtNight": false,
     "MaxHealth": 400,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Reptile",
     "_InteractionVars": {
       "Melee_Start": {

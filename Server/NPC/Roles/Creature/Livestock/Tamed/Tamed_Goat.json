@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "NeedsSeekConsumeStartDistance": 1.85,
     "NeedsSeekConsumeMaintainMaxDistance": 1.6,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.6],
@@ -31,7 +32,7 @@
     "AttackWhenStartled": true,
     "Attack": "Root_NPC_Attack_Melee",
     "ProduceItem": "Ingredient_Poop",
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Goat",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

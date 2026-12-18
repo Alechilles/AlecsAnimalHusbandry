@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "MountMovementConfig": "AH_Mount_Ram",
     "NeedsSeekConsumeStartDistance": 2,
     "NeedsSeekConsumeMaintainMaxDistance": 1.75,
@@ -28,7 +29,7 @@
     "AttackWhenStartled": true,
     "Attack": "Root_NPC_Attack_Melee",
     "ProduceItem": "Ingredient_Poop",
-    "IsMemory": false,
+    "IsMemory": true,
     "IsMountable": true,
     "MountAnchorX": 0,
     "MountAnchorY": 1.3,

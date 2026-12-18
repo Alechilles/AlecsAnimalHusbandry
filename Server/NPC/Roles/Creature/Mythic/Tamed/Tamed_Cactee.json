@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Cactee",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.4],
@@ -11,7 +12,7 @@
     "DropList": "Drop_Cactee",
     "MaxHealth": 61,
     "MaxSpeed": 10,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Critter",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

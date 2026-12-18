@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Trillodon",
     "MountMovementConfig": "AH_Mount_Trillodon",
     "Appearance": "Trillodon",
     "NeedsSeekConsumeStartDistance": 2.75,
@@ -7,7 +8,7 @@
     "NeedsSeekConsumeMaintainDistanceRange": [1, 2.5],
     "DropList": "Drop_Trillodon",
     "MaxHealth": 145,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Reptile",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.4],
@@ -28,7 +29,7 @@
     "AlertedRange": 13,
     "AlertedActionRange": 3.5,
     "AbsoluteDetectionRange": 1.5,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Boar_Piglet",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

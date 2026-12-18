@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Tortoise",
     "MountMovementConfig": "AH_Mount_Tortoise",
     "NeedsSeekConsumeStartDistance": 2,
     "NeedsSeekConsumeMaintainMaxDistance": 1.75,
@@ -8,7 +9,7 @@
     "DropList": "Drop_Tortoise",
     "MaxSpeed": 4,
     "MaxHealth": 103,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Reptile",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

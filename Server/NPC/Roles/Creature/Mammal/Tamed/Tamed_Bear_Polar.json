@@ -2,6 +2,9 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "IsMemory": true,
+    "MemoriesCategory": "Predator",
+    "MemoriesNameOverride": "Bear_Polar",
     "MountMovementConfig": "AH_Mount_Bear_Polar",
     "Appearance": "Bear_Polar",
     "NeedsSeekConsumeStartDistance": 2.5,

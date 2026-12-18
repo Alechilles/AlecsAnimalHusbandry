@@ -2,6 +2,9 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "IsMemory": true,
+    "MemoriesCategory": "Critter",
+    "MemoriesNameOverride": "Snake_Cobra",
     "NeedsSeekConsumeStartDistance": 1.85,
     "NeedsSeekConsumeMaintainMaxDistance": 1.6,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.6],

@@ -1,5 +1,6 @@
 {
   "Modify": {
+    "MemoriesNameOverride": "Tetrabird",
     "MountMovementConfig": "AH_Mount_Tetrabird",
     "NeedsSeekConsumeStartDistance": 2,
     "NeedsSeekConsumeMaintainMaxDistance": 1.75,
@@ -12,7 +13,7 @@
     "MaxHealth": 38,
     "WanderRadius": 7,
     "RunThreshold": 0.6,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Avian",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

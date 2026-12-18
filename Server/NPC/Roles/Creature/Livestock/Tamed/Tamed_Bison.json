@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "MountMovementConfig": "AH_Mount_Bison",
     "Appearance": "Bison",
     "NeedsSeekConsumeStartDistance": 2.5,
@@ -32,7 +33,7 @@
     "AttackWhenStartled": true,
     "Attack": "Root_NPC_Attack_Melee",
     "ProduceItem": "Ingredient_Poop",
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Bison",
     "_InteractionVars": {
       "Melee_Start": {

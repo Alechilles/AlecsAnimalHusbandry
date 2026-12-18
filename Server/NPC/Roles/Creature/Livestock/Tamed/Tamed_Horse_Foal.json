@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesCategory": "Livestock",
     "NeedsSeekConsumeStartDistance": 1.85,
     "NeedsSeekConsumeMaintainMaxDistance": 1.6,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.6],
@@ -25,7 +26,7 @@
     "AlertedActionRange": 3.5,
     "AbsoluteDetectionRange": 1.5,
     "ProduceItem": "Ingredient_Poop",
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesNameOverride": "Horse_Foal",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

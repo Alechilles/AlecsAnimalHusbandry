@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Yeti",
     "Appearance": "Yeti",
     "NeedsSeekConsumeStartDistance": 2.5,
     "NeedsSeekConsumeMaintainMaxDistance": 2.25,
@@ -15,7 +16,7 @@
     "HearingRange": 12,
     "AbsoluteDetectionRange": 2,
     "AlertedRange": 18,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Mythic",
     "AlertedTime": [
       4,

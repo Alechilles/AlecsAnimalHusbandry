@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Molerat",
     "NeedsSeekConsumeStartDistance": 1.65,
     "NeedsSeekConsumeMaintainMaxDistance": 1.4,
     "NeedsSeekConsumeMaintainDistanceRange": [1, 1.4],
@@ -44,7 +45,7 @@
     "CombatMovingRelativeSpeed": 0.3,
     "AlwaysSleepAtNight": false,
     "DayTimeNapWeight": 0,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Critter",
     "_InteractionVars": {
       "Melee_Start": {

@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Aerial_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Sparrow",
     "FlightFormation": "Cluster",
     "GroundPeckEnabled": true,
     "Appearance": "Sparrow",
@@ -12,7 +13,7 @@
     "MaxHealth": 15,
     "MaxSpeed": 20,
     "WanderRadius": 7,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Avian",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

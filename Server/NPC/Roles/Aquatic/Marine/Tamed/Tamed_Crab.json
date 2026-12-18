@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Livestock_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Crab",
     "MountMovementConfig": "AH_Mount_Crab",
     "NeedsSeekConsumeStartDistance": 1.5,
     "NeedsSeekConsumeMaintainMaxDistance": 1.25,
@@ -10,7 +11,7 @@
     "FlockArray": ["Tamed_Crab"],
     "DropList": "Drop_Crab",
     "MaxHealth": 49,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Freshwater",
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

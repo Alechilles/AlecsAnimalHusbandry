@@ -2,6 +2,7 @@
   "Type": "Variant",
   "Reference": "AH_Template_Predator_Tamed",
   "Modify": {
+    "MemoriesNameOverride": "Emberwulf",
     "DeathParticles": "Effect_Death_Flames",
     "MountMovementConfig": "AH_Mount_Emberwulf",
     "Appearance": "Emberwulf",
@@ -43,7 +44,7 @@
     "AlwaysSleepAtNight": false,
     "DayTimeNapWeight": 0,
     "TimidDuringDay": false,
-    "IsMemory": false,
+    "IsMemory": true,
     "MemoriesCategory": "Mythic",
     "_InteractionVars": {
       "Melee_Start": {
