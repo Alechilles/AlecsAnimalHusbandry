@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Memories: the Fire Dragon, Arctic Fox and Raccoon have icons, and the Raccoon now has an entry. With Celly's Baby Animals, the Tetrabird Chick, Flamingo Chick, Fox Cub and Arctic Fox Cub have icons too.
+- Memories: a tamed dragon records the same memory as the wild one, and a flocking Pigeon records the Pigeon memory, instead of separate entries with no icon.
+
 ## 5.0.1 - Full Release for Update 8 - 2026-12-10
 
 No changes from 5.0.0, which was a beta on CurseForge until Hytale 0.8 left pre-release. Use it with Tamework 6.0.1,
