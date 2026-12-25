@@ -64,7 +64,7 @@ Their configured young and tamed variants share the same trait pool.
 ## Base Stat Note
 This mod defines **trait multipliers**, XP leveling, and passive talent behavior.
 Base species HP/damage/speed values come from the role assets they inherit from.
-Use this page to understand the modifier ranges your lines can roll and inherit; leveling and talents add modest long-term bonuses on top of those inherited base stats.
+Use this page to understand the modifier ranges your lines can roll and inherit; leveling and talents add modest long-term bonuses on top of those inherited base stats. See the [Leveling and Experience Guide](/mod/alecs-animal-husbandry/leveling-and-experience-guide) for how XP is earned.
 
 ## Breeding Strategy
 1. Keep your best breeder pairs separated and protected.

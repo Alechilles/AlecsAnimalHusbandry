@@ -19,6 +19,7 @@ This section contains practical play guides for day-to-day companion management.
 - [Sharing Your Animals](/mod/alecs-animal-husbandry/sharing-your-animals)
 - [Breeding and Growth Guide](/mod/alecs-animal-husbandry/breeding-and-growth-guide)
 - [Traits and Stats Guide](/mod/alecs-animal-husbandry/traits-and-stats-guide)
+- [Leveling and Experience Guide](/mod/alecs-animal-husbandry/leveling-and-experience-guide)
 - [Troubleshooting](/mod/alecs-animal-husbandry/troubleshooting)
 - [Lil Cluck](/mod/alecs-animal-husbandry/lil-cluck)
 
@@ -28,7 +29,8 @@ This section contains practical play guides for day-to-day companion management.
 3. [Commands and Controls](/mod/alecs-animal-husbandry/commands-and-controls)
 4. [Breeding and Growth Guide](/mod/alecs-animal-husbandry/breeding-and-growth-guide)
 5. [Traits and Stats Guide](/mod/alecs-animal-husbandry/traits-and-stats-guide)
-6. [Troubleshooting](/mod/alecs-animal-husbandry/troubleshooting)
+6. [Leveling and Experience Guide](/mod/alecs-animal-husbandry/leveling-and-experience-guide)
+7. [Troubleshooting](/mod/alecs-animal-husbandry/troubleshooting)
 
 ## Related Section
 - [Reference Library Index](/mod/alecs-animal-husbandry/reference-library-index)

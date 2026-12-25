@@ -48,10 +48,12 @@ Parent: [Gameplay Guides Index](/mod/alecs-animal-husbandry/gameplay-guides-inde
 - Lifecycle role families map adult, baby, and optional adolescent roles.
 
 ## XP Levels and Talents
-- Tamed companions gain XP from activities that fit their group.
-- Livestock progress mainly through feeding, harvests, and breeding.
-- Critters and neutral wildlife progress from care-focused activities, with only light combat XP where appropriate.
-- Beasts level the slowest and gain most of their progress from real combat plus long-term care.
+- Tamed companions earn XP from four actions: being fed (once per 15 minutes per animal, by hand or from a trough), being harvested, becoming a parent, and dealing or taking damage in a real fight.
+- Livestock earn XP from feeding and breeding. Chickens, cows, sheep, skrills, and mosshorns also earn it from harvests. Livestock earn none from combat.
+- Critters earn XP from feeding and breeding only. Neutral wildlife and birds also earn a little from combat.
+- Beasts level the slowest and earn most of their XP from combat, plus feeding and breeding.
+- Each level adds a small stat bonus and 1 talent point.
+- Exact XP values, level costs, and fixes when an animal is not gaining XP: [Leveling and Experience Guide](/mod/alecs-animal-husbandry/leveling-and-experience-guide)
 - Talent choices are passive bonuses for health, movement, harvest utility, care upkeep, happiness, breeding reliability, revive recovery, or restrained combat power.
 
 ## Traits

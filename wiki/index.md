@@ -23,6 +23,7 @@ is_index: true
 - [Sharing Your Animals](/mod/alecs-animal-husbandry/sharing-your-animals)
 - [Breeding and Growth Guide](/mod/alecs-animal-husbandry/breeding-and-growth-guide)
 - [Traits and Stats Guide](/mod/alecs-animal-husbandry/traits-and-stats-guide)
+- [Leveling and Experience Guide](/mod/alecs-animal-husbandry/leveling-and-experience-guide)
 - [Troubleshooting](/mod/alecs-animal-husbandry/troubleshooting)
 - [Lil Cluck](/mod/alecs-animal-husbandry/lil-cluck)
 
