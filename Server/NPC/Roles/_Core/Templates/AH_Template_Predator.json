@@ -710,7 +710,7 @@
   },
   "Instructions": [
     {
-      "$Comment": "Disable natural health regeneration while engaged; restore it after disengaging.",
+      "$Comment": "Disable natural health regeneration while engaged, fully tranquilized or tranquilized asleep, so a weakened beast stays tameable; restore it otherwise.",
       "Continue": true,
       "Instructions": [
         {
@@ -728,6 +728,14 @@
               {
                 "Type": "State",
                 "State": "Alerted"
+              },
+              {
+                "Type": "State",
+                "State": "Sleep.Tranquilized"
+              },
+              {
+                "Type": "Flag",
+                "Name": "TranquilizerSleepEligible"
               }
             ]
           },
