@@ -1,0 +1,10 @@
+{
+  "$Comment": "Held picture of the tranquilizer indicator. AH_Component_Tranquilizer_Indicator re-spawns it every 0.4 s, so it is gone within 0.55 s of the last refresh.",
+  "Spawners": [
+    {
+      "SpawnerId": "AH_Tranquilizer_Pie2_0"
+    }
+  ],
+  "CullDistance": 64,
+  "IsImportant": true
+}

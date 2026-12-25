@@ -571,6 +571,18 @@
       "Value": 50,
       "Description": "Minimum remaining tranquilizer duration required to force Sleep.Tranquilized. Raise this to require multiple tranquilizer hits (duration stacking)."
     },
+    "TranquilizerIndicatorOffset": {
+      "Value": [
+        0,
+        3.5,
+        0
+      ],
+      "Description": "Offset of the tranquilizer indicator from the model's root bone, before model scale. Keep it above the health bar."
+    },
+    "TranquilizerIndicatorScale": {
+      "Value": 1.6,
+      "Description": "Size of the tranquilizer indicator, before model scale."
+    },
     "TranquilizerSleepHealthRange": {
       "Value": [
         0,
@@ -928,6 +940,32 @@
         {
           "Type": "State",
           "State": "Sleep.Tranquilized"
+        }
+      ]
+    },
+    {
+      "$Comment": "Show how many more darts the beast needs, that it is still too healthy to sleep, or that it can be tamed.",
+      "Enabled": {
+        "Compute": "IsTameable"
+      },
+      "Continue": true,
+      "Instructions": [
+        {
+          "Reference": "AH_Component_Tranquilizer_Indicator",
+          "Modify": {
+            "SleepThresholdSeconds": {
+              "Compute": "TranquilizerSleepThresholdSeconds"
+            },
+            "SleepHealthRange": {
+              "Compute": "TranquilizerSleepHealthRange"
+            },
+            "IndicatorOffset": {
+              "Compute": "TranquilizerIndicatorOffset"
+            },
+            "IndicatorScale": {
+              "Compute": "TranquilizerIndicatorScale"
+            }
+          }
         }
       ]
     },
