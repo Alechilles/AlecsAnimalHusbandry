@@ -50,6 +50,17 @@ You can press `F` on a tamed Beast to quick-toggle simple modes (`Follow`, `Hold
  
 
 
+## Tranquilizer Icon
+A wild beast shows an icon above it while it is tranquilized:
+
+| Icon | Meaning |
+|:---|:---|
+| Circle with slices | One slice per dart needed. Bright slices still count, dark slices are darts you still need. |
+| Heart | Enough tranquilizer, but health is above 20%. Keep attacking. |
+| Green check | Asleep and ready for its preferred food. |
+
+Beasts that need one dart never show the circle. A beast with enough tranquilizer does not heal until it wears off.
+
 ## Tranquilizer Shot Math
 - Tranquilizer duration per hit: **30 seconds**
 - Hits stack duration

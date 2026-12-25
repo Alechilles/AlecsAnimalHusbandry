@@ -223,7 +223,7 @@ The demo instancing and tutorial system is an alpha project, so please expect to
 <ol>
   <li>Craft tranquilizer gear: <a href="https://wiki.hytalemodding.dev/mod/alecs-animal-husbandry/tranquilizer-potion" target="_blank" rel="noopener noreferrer">Tranquilizer Potion</a>, <a href="https://wiki.hytalemodding.dev/mod/alecs-animal-husbandry/tranquilizer-arrows" target="_blank" rel="noopener noreferrer">Tranquilizer Darts</a>, and <a href="https://wiki.hytalemodding.dev/mod/alecs-animal-husbandry/tranquilizer-shortbow" target="_blank" rel="noopener noreferrer">Tranquilizer Dart Rifle</a>. Tamework 5.0.x names the last two Tranquilizer Arrows and Tranquilizer Shortbow.</li>
   <li>Bring a Beast to <strong>20% HP or lower</strong>.</li>
-  <li>Apply tranquilizer pressure until it is forced into sleep.</li>
+  <li>Shoot it with tranquilizer darts until it falls asleep. The icon above it fills one slice per dart, shows a heart while the Beast is still too healthy, and a green check when it is ready.</li>
   <li>Tame the sleeping Beast with its preferred food.</li>
   <li>Upgrade to the <a href="https://wiki.hytalemodding.dev/mod/alecs-animal-husbandry/combat-beast-flute" target="_blank" rel="noopener noreferrer"><strong>Combat Beast Flute</strong></a> once you can craft it with Wild Wisteria Logs, Shadoweave Fabric Scrap, Fire Essence, and Concentrated Life Essence.</li>
 </ol>

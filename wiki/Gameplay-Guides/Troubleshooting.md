@@ -17,6 +17,14 @@ Check these first:
 5. The breeding cooldown, including its random added time, has elapsed.
 6. Nearby same-type limits are not exceeded.
 
+## "I can't tame a hostile beast"
+A beast can only be fed while it is asleep from tranquilizer and at 20% health or lower. Look at the icon above it:
+- **Circle with dark slices:** it needs more darts, one for each dark slice. Slices go dark again as the tranquilizer wears off.
+- **Heart:** it has enough tranquilizer, but it is still too healthy. Bring it to 20% health or lower.
+- **Green check:** it is ready. Feed it its [preferred food](/mod/alecs-animal-husbandry/beast-taming-reference).
+
+On version 5.0.2 and older, sleeping beasts healed back above 20% within seconds. Update the mod if there is no icon.
+
 ## "They keep getting unhappy"
 Common causes:
 - Food chest not in range.
