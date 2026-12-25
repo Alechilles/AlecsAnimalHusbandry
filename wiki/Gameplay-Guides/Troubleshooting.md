@@ -25,8 +25,6 @@ A beast can only be fed while it is asleep from tranquilizer and at 20% health o
 
 The icons are explained in full under [Reading the Tranquilizer Icon](/mod/alecs-animal-husbandry/beast-taming-reference#reading-the-tranquilizer-icon).
 
-On version 5.0.2 and older, sleeping beasts healed back above 20% within seconds. Update the mod if there is no icon.
-
 ## "They keep getting unhappy"
 Common causes:
 - Food chest not in range.
