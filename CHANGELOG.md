@@ -1,6 +1,6 @@
 # Changelog
 
-## 5.0.3 - Beast Taming Feedback - Unreleased
+## 5.0.3 - Beast Taming Feedback - 2026-12-24
 
 - Beasts show their tranquilizer progress above their head. Each slice of the circle is one dart: bright slices still count, dark slices are darts you still need. A heart means the beast has enough tranquilizer but is still above 20% health. A green check means it is asleep and ready for its preferred food.
 - Fixed tranquilized beasts healing back to full health while asleep, so they could no longer be tamed after a few seconds. Predators and all three dragons stop healing once they have enough tranquilizer, until it wears off.
