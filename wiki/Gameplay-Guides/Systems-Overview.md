@@ -32,7 +32,7 @@ Parent: [Gameplay Guides Index](/mod/alecs-animal-husbandry/gameplay-guides-inde
 - Core items come from Alec's Tamework: Tranquilizer Potion, Tranquilizer Darts, and Tranquilizer Dart Rifle.
 - Glowing Purple Mushrooms for the potion can be made renewable through [Glowing Purple Mushroom Spores](/mod/alecs-animal-husbandry/glowing-purple-mushroom-spores).
 - Animal Husbandry Beast roles use tranquilizer sleep parameters to determine when sleep can trigger.
-- An icon above the Beast shows how many more darts it needs, whether it is still too healthy, and when it is ready to tame.
+- An [icon above the Beast](/mod/alecs-animal-husbandry/beast-taming-reference#reading-the-tranquilizer-icon) shows how many more darts it needs, whether it is still too healthy, and when it is ready to tame.
 - This is why Beast taming feels more like a hunt-and-subdue loop than livestock taming.
 - Once tame is complete, Beasts move into the same ownership/command ecosystem as other companions.
 - Full progression details: [Beast Taming Reference](/mod/alecs-animal-husbandry/beast-taming-reference)

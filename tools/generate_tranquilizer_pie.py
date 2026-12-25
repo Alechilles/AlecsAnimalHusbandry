@@ -1,9 +1,10 @@
 """Generates the tranquilizer indicator that floats above wild beasts.
 
-Writes three things that have to stay in step:
+Writes four things that have to stay in step:
 - the sprite sheet (one 64 px frame per picture)
 - one particle system and spawner per picture
 - the role component that picks the picture for the beast's current tranquilizer
+- the icon pictures the wiki shows
 
 A beast that needs N darts shows a pie with N slices. Lit slices are darts that still count, dark slices are darts
 still needed. Once it has had enough, the pie is replaced by a heart (too healthy to fall asleep) or a check mark
@@ -107,6 +108,24 @@ def write_sheet():
     path = ROOT / "Common" / TEXTURE
     path.parent.mkdir(parents=True, exist_ok=True)
     sheet.save(path, optimize=True)
+
+
+def write_wiki_icons():
+    """Icons in their in-game colour: every state of a four-dart beast, and one example per slice count."""
+    def icon(image, color):
+        art = pixelate(image)
+        tint = [int(color[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        channels = [c.point(lambda v, t=t: round(v * t)) for c, t in zip(art.split(), tint)]
+        return Image.merge("RGBA", (*channels, art.getchannel("A")))
+
+    folder = ROOT / "docs/wiki-images/tranquilizer"
+    folder.mkdir(parents=True, exist_ok=True)
+    for lit in range(4):
+        icon(pie(4, lit), LILAC).save(folder / f"icon-slices-{lit}-of-4.png", optimize=True)
+    icon(badge("heart"), RED).save(folder / "icon-heart.png", optimize=True)
+    icon(badge("check"), GREEN).save(folder / "icon-check.png", optimize=True)
+    for darts in (2, 3, 5, 6):
+        icon(pie(darts, darts - 1), LILAC).save(folder / f"icon-{darts}-darts.png", optimize=True)
 
 
 def write_particles():
@@ -252,3 +271,4 @@ if __name__ == "__main__":
     write_particles()
     write_sleep()
     write_component()
+    write_wiki_icons()

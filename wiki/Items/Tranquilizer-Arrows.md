@@ -15,7 +15,7 @@ Back to: [Items Index](/mod/alecs-animal-husbandry/items-index)
 Tamework 5.1.0 renamed this item to **Tranquilizer Dart**. Tamework 5.0.x still calls it Tranquilizer Arrow. The item id `Weapon_Arrow_Tranquilizer` is unchanged.
 
 ## Used For
-- Fired from the [Tranquilizer Dart Rifle](/mod/alecs-animal-husbandry/tranquilizer-shortbow) to tranquilize Beasts for taming.
+- Fired from the [Tranquilizer Dart Rifle](/mod/alecs-animal-husbandry/tranquilizer-shortbow) to tranquilize Beasts for taming. Each dart fills one slice of the [icon above the Beast](/mod/alecs-animal-husbandry/beast-taming-reference#reading-the-tranquilizer-icon).
 - Depends on [Tranquilizer Potion](/mod/alecs-animal-husbandry/tranquilizer-potion), which can be sustained by growing [Glowing Purple Mushroom Spores](/mod/alecs-animal-husbandry/glowing-purple-mushroom-spores).
 
 ## Recipe

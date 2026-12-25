@@ -19,9 +19,11 @@ Check these first:
 
 ## "I can't tame a hostile beast"
 A beast can only be fed while it is asleep from tranquilizer and at 20% health or lower. Look at the icon above it:
-- **Circle with dark slices:** it needs more darts, one for each dark slice. Slices go dark again as the tranquilizer wears off.
-- **Heart:** it has enough tranquilizer, but it is still too healthy. Bring it to 20% health or lower.
-- **Green check:** it is ready. Feed it its [preferred food](/mod/alecs-animal-husbandry/beast-taming-reference).
+- <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-slices-2-of-4.png" alt="Circle with dark slices" width="24" /> **Circle with dark slices:** it needs more darts, one for each dark slice. Slices go dark again as the tranquilizer wears off.
+- <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-heart.png" alt="Red heart" width="24" /> **Heart:** it has enough tranquilizer, but it is still too healthy. Bring it to 20% health or lower.
+- <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-check.png" alt="Green check mark" width="24" /> **Green check:** it is ready. Feed it its [preferred food](/mod/alecs-animal-husbandry/beast-taming-reference#beast-taming-and-feeding-table).
+
+The icons are explained in full under [Reading the Tranquilizer Icon](/mod/alecs-animal-husbandry/beast-taming-reference#reading-the-tranquilizer-icon).
 
 On version 5.0.2 and older, sleeping beasts healed back above 20% within seconds. Update the mod if there is no icon.
 

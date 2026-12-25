@@ -30,7 +30,7 @@ This page is a practical quick-reference for Beast taming.
 
 2. Craft the [Tranquilizer Dart Rifle](/mod/alecs-animal-husbandry/tranquilizer-shortbow) and [Tranquilizer Darts](/mod/alecs-animal-husbandry/tranquilizer-arrows) at an [Animal Husbandry Workbench](/mod/alecs-animal-husbandry/animal-husbandry-workbench). Animal Husbandry 4.0.0 uses the Weapon Bench instead.
 3. Weaken beast by attacking until its health is 20% or less. 
-4. Shoot beast with tranquilizer darts until it falls asleep. 
+4. Shoot beast with tranquilizer darts until it falls asleep. The [icon above it](#reading-the-tranquilizer-icon) shows how many more darts it needs.
     - It doesn't matter if you build the tranquilizer stacks or get it below 20% first.
 
 5. Once asleep, feed its [preferred food](#beast-taming-and-feeding-table) to complete the taming process.
@@ -50,16 +50,39 @@ You can press `F` on a tamed Beast to quick-toggle simple modes (`Follow`, `Hold
  
 
 
-## Tranquilizer Icon
-A wild beast shows an icon above it while it is tranquilized:
+## Reading the Tranquilizer Icon
+A wild beast shows an icon above it while it has any tranquilizer in it (Animal Husbandry 5.0.3 and newer). The icon tells you what to do next:
 
-| Icon | Meaning |
-|:---|:---|
-| Circle with slices | One slice per dart needed. Bright slices still count, dark slices are darts you still need. |
-| Heart | Enough tranquilizer, but health is above 20%. Keep attacking. |
-| Green check | Asleep and ready for its preferred food. |
+| Icon | What it means | What to do |
+|:---:|:---|:---|
+| <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-slices-2-of-4.png" alt="Circle with two bright and two dark slices" width="48" /> | **Needs more darts.** Each slice is one dart. Bright slices are done, dark slices are still missing. | Shoot one dart for each dark slice. |
+| <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-heart.png" alt="Red heart" width="48" /> | **Too healthy to sleep.** It has enough tranquilizer, but its health is above 20%. The heart flashes red and orange. | Attack it until it is at 20% health or lower. |
+| <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-check.png" alt="Green check mark" width="48" /> | **Ready to tame.** It has enough tranquilizer and is at 20% health or lower, so it falls asleep. | Feed it its [preferred food](#beast-taming-and-feeding-table). |
 
-Beasts that need one dart never show the circle. A beast with enough tranquilizer does not heal until it wears off.
+![A Grizzly Bear with two of four slices filled, then with the heart, then asleep with the green check](https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-in-game.png)
+
+### Counting Slices
+The number of slices is the number of darts that beast needs, so tougher beasts have more slices. A Grizzly Bear needs four darts:
+
+| 1 dart | 2 darts | 3 darts | 4 darts, health above 20% | 4 darts, health 20% or lower |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-slices-1-of-4.png" alt="One of four slices bright" width="48" /> | <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-slices-2-of-4.png" alt="Two of four slices bright" width="48" /> | <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-slices-3-of-4.png" alt="Three of four slices bright" width="48" /> | <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-heart.png" alt="Red heart" width="48" /> | <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-check.png" alt="Green check mark" width="48" /> |
+
+This is how the circle looks one dart before each kind of beast has had enough:
+
+| 2 darts | 3 darts | 4 darts | 5 darts | 6 darts |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-2-darts.png" alt="Two slices, one bright" width="48" /> | <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-3-darts.png" alt="Three slices, two bright" width="48" /> | <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-slices-3-of-4.png" alt="Four slices, three bright" width="48" /> | <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-5-darts.png" alt="Five slices, four bright" width="48" /> | <img src="https://raw.githubusercontent.com/Alechilles/AlecsAnimalHusbandry/main/docs/wiki-images/tranquilizer/icon-6-darts.png" alt="Six slices, five bright" width="48" /> |
+| Fox, Spider, Molerat | Wolf, Hyena, Scorpion | Bear, Crocodile, Tiger | Yeti | Cave Rex |
+
+The Rat and Larva Silk need only one dart, so they skip the circle and go straight to the heart or the green check.
+
+### Good to Know
+- **Darts wear off.** If you wait too long between shots, a bright slice goes dark again and needs another dart. You have about 10 seconds to spare in total, so shoot your darts close together.
+- **Enough is enough.** Once the beast has had enough darts, it needs no more. The heart or green check stays until all of its tranquilizer has run out.
+- **The order does not matter.** You can weaken the beast first or tranquilize it first.
+- **No healing.** A beast with enough tranquilizer does not regain health, so you can take your time weakening it. This ends when the tranquilizer runs out.
+- **It wakes up.** A sleeping beast wakes when its tranquilizer runs out. Have its food ready before the last dart.
 
 ## Tranquilizer Shot Math
 - Tranquilizer duration per hit: **30 seconds**

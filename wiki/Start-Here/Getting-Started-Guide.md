@@ -79,7 +79,7 @@ View [Animal Taming Reference](/mod/alecs-animal-husbandry/animal-taming-referen
 1. Craft Tranquilizer Potion at Lv2 Alchemy Workbench.
    - (Note: [Glowing Purple Mushrooms](/mod/alecs-animal-husbandry/glowing-purple-mushroom-spores) can be cultivated with seeds crafted at Lv6 Farming Bench)
 2. Craft the Tranquilizer Dart Rifle and Tranquilizer Darts at an Animal Husbandry Workbench (Lv2 Weapon Bench in Animal Husbandry 4.0.0).
-3. Weaken the beast to 20% HP or lower, then shoot tranquilizer darts until it sleeps.
+3. Weaken the beast to 20% HP or lower, then shoot tranquilizer darts until it sleeps. The [icon above it](/mod/alecs-animal-husbandry/beast-taming-reference#reading-the-tranquilizer-icon) shows how many darts are left, and turns into a green check when you can feed it.
 4. Feed the sleeping beast its preferred food to complete the taming process.
 5. Link beast with [Combat Beast Flute](/mod/alecs-animal-husbandry/combat-beast-flute) to manage health and happiness, and command up to 3 Active beasts at a time in combat.
    - (Note: Flute requires Wild Wisteria wood, grown from Wild Wisteria sapling, Lv6 Farming Bench).
