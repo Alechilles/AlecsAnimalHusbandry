@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 5.1.0 - World Time Breeding - 2026-12-29
 
 Needs Alec's Tamework 6.2.0 or newer.
 
