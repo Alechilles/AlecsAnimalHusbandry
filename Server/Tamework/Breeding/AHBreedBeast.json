@@ -79,9 +79,9 @@
     "RequireSameRoleId": true
   },
   "Cooldowns": {
-    "BaseCooldownMinutes": 45,
+    "BaseCooldownMinutes": 1350,
     "MinDelaySeconds": 0,
-    "MaxDelaySeconds": 300
+    "MaxDelaySeconds": 9000
   },
   "PassiveBreeding": {
     "Enabled": true,
@@ -89,7 +89,7 @@
     "Basis": "REAL_TIME"
   },
   "Timing": {
-    "Basis": "WORLD_TIME_SCALED"
+    "Basis": "WORLD_TIME"
   },
   "Gender": {
     "Enabled": true,
@@ -114,7 +114,7 @@
   },
   "OffspringLifecycle": {
     "Enabled": true,
-    "TimeToFullGrownMinutes": 120,
+    "TimeToFullGrownMinutes": 3600,
     "BabyStartScale": 0.6,
     "AdolescentStartScale": 0.82,
     "AdultStartScale": 0.82,
@@ -127,12 +127,12 @@
         "MaxNearbySameType": 3
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 180
+        "TimeToFullGrownMinutes": 5400
       }
     },
     "Tamed_Bear_Polar": {
@@ -140,12 +140,12 @@
         "MaxNearbySameType": 3
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 180
+        "TimeToFullGrownMinutes": 5400
       }
     },
     "Tamed_Crocodile": {
@@ -153,12 +153,12 @@
         "MaxNearbySameType": 4
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 100,
-        "MinDelaySeconds": 300,
-        "MaxDelaySeconds": 900
+        "BaseCooldownMinutes": 3000,
+        "MinDelaySeconds": 9000,
+        "MaxDelaySeconds": 27000
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 200
+        "TimeToFullGrownMinutes": 6000
       }
     },
     "Tamed_Dragon_Frost": {
@@ -166,12 +166,12 @@
         "MaxNearbySameType": 4
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 180,
-        "MinDelaySeconds": 540,
-        "MaxDelaySeconds": 1620
+        "BaseCooldownMinutes": 5400,
+        "MinDelaySeconds": 16200,
+        "MaxDelaySeconds": 48600
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 300
+        "TimeToFullGrownMinutes": 9000
       }
     },
     "Tamed_Dragon_Fire": {
@@ -179,12 +179,12 @@
         "MaxNearbySameType": 4
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 180,
-        "MinDelaySeconds": 540,
-        "MaxDelaySeconds": 1620
+        "BaseCooldownMinutes": 5400,
+        "MinDelaySeconds": 16200,
+        "MaxDelaySeconds": 48600
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 300
+        "TimeToFullGrownMinutes": 9000
       }
     },
     "Tamed_Dragon_Void": {
@@ -192,12 +192,12 @@
         "MaxNearbySameType": 4
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 180,
-        "MinDelaySeconds": 540,
-        "MaxDelaySeconds": 1620
+        "BaseCooldownMinutes": 5400,
+        "MinDelaySeconds": 16200,
+        "MaxDelaySeconds": 48600
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 300
+        "TimeToFullGrownMinutes": 9000
       }
     },
     "Tamed_Emberwulf": {
@@ -205,12 +205,12 @@
         "MaxNearbySameType": 2
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 85,
-        "MinDelaySeconds": 255,
-        "MaxDelaySeconds": 765
+        "BaseCooldownMinutes": 2550,
+        "MinDelaySeconds": 7650,
+        "MaxDelaySeconds": 22950
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 220
+        "TimeToFullGrownMinutes": 6600
       }
     },
     "Tamed_Fen_Stalker": {
@@ -218,12 +218,12 @@
         "MaxNearbySameType": 4
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 95,
-        "MinDelaySeconds": 285,
-        "MaxDelaySeconds": 855
+        "BaseCooldownMinutes": 2850,
+        "MinDelaySeconds": 8550,
+        "MaxDelaySeconds": 25650
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 170
+        "TimeToFullGrownMinutes": 5100
       }
     },
     "Tamed_Fox": {
@@ -231,12 +231,12 @@
         "MaxNearbySameType": 6
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 90
+        "TimeToFullGrownMinutes": 2700
       }
     },
     "Tamed_Fox_Arctic": {
@@ -244,12 +244,12 @@
         "MaxNearbySameType": 6
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 90
+        "TimeToFullGrownMinutes": 2700
       }
     },
     "Tamed_Hyena": {
@@ -257,12 +257,12 @@
         "MaxNearbySameType": 5
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 75,
-        "MinDelaySeconds": 225,
-        "MaxDelaySeconds": 675
+        "BaseCooldownMinutes": 2250,
+        "MinDelaySeconds": 6750,
+        "MaxDelaySeconds": 20250
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 120
+        "TimeToFullGrownMinutes": 3600
       }
     },
     "Tamed_Larva_Silk": {
@@ -270,12 +270,12 @@
         "MaxNearbySameType": 8
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 50,
-        "MinDelaySeconds": 150,
-        "MaxDelaySeconds": 450
+        "BaseCooldownMinutes": 1500,
+        "MinDelaySeconds": 4500,
+        "MaxDelaySeconds": 13500
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 60
+        "TimeToFullGrownMinutes": 1800
       }
     },
     "Tamed_Leopard_Snow": {
@@ -283,12 +283,12 @@
         "MaxNearbySameType": 4
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 85,
-        "MinDelaySeconds": 255,
-        "MaxDelaySeconds": 765
+        "BaseCooldownMinutes": 2550,
+        "MinDelaySeconds": 7650,
+        "MaxDelaySeconds": 22950
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 140
+        "TimeToFullGrownMinutes": 4200
       }
     },
     "Tamed_Molerat": {
@@ -296,12 +296,12 @@
         "MaxNearbySameType": 7
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 55,
-        "MinDelaySeconds": 165,
-        "MaxDelaySeconds": 495
+        "BaseCooldownMinutes": 1650,
+        "MinDelaySeconds": 4950,
+        "MaxDelaySeconds": 14850
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 80
+        "TimeToFullGrownMinutes": 2400
       }
     },
     "Tamed_Raptor_Cave": {
@@ -309,12 +309,12 @@
         "MaxNearbySameType": 5
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 80,
-        "MinDelaySeconds": 240,
-        "MaxDelaySeconds": 720
+        "BaseCooldownMinutes": 2400,
+        "MinDelaySeconds": 7200,
+        "MaxDelaySeconds": 21600
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 130
+        "TimeToFullGrownMinutes": 3900
       }
     },
     "Tamed_Rat": {
@@ -322,12 +322,12 @@
         "MaxNearbySameType": 10
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 45,
-        "MinDelaySeconds": 135,
-        "MaxDelaySeconds": 405
+        "BaseCooldownMinutes": 1350,
+        "MinDelaySeconds": 4050,
+        "MaxDelaySeconds": 12150
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 50
+        "TimeToFullGrownMinutes": 1500
       }
     },
     "Tamed_Rex_Cave": {
@@ -335,12 +335,12 @@
         "MaxNearbySameType": 2
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 110,
-        "MinDelaySeconds": 330,
-        "MaxDelaySeconds": 990
+        "BaseCooldownMinutes": 3300,
+        "MinDelaySeconds": 9900,
+        "MaxDelaySeconds": 29700
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 210
+        "TimeToFullGrownMinutes": 6300
       }
     },
     "Tamed_Scorpion": {
@@ -348,12 +348,12 @@
         "MaxNearbySameType": 6
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 70,
-        "MinDelaySeconds": 210,
-        "MaxDelaySeconds": 630
+        "BaseCooldownMinutes": 2100,
+        "MinDelaySeconds": 6300,
+        "MaxDelaySeconds": 18900
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 100
+        "TimeToFullGrownMinutes": 3000
       }
     },
     "Tamed_Slug_Magma": {
@@ -361,12 +361,12 @@
         "MaxNearbySameType": 8
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 50,
-        "MinDelaySeconds": 150,
-        "MaxDelaySeconds": 450
+        "BaseCooldownMinutes": 1500,
+        "MinDelaySeconds": 4500,
+        "MaxDelaySeconds": 13500
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 60
+        "TimeToFullGrownMinutes": 1800
       }
     },
     "Tamed_Snake_Cobra": {
@@ -374,12 +374,12 @@
         "MaxNearbySameType": 7
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 90
+        "TimeToFullGrownMinutes": 2700
       }
     },
     "Tamed_Snake_Marsh": {
@@ -387,12 +387,12 @@
         "MaxNearbySameType": 7
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 55,
-        "MinDelaySeconds": 165,
-        "MaxDelaySeconds": 495
+        "BaseCooldownMinutes": 1650,
+        "MinDelaySeconds": 4950,
+        "MaxDelaySeconds": 14850
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 80
+        "TimeToFullGrownMinutes": 2400
       }
     },
     "Tamed_Snake_Rattle": {
@@ -400,12 +400,12 @@
         "MaxNearbySameType": 7
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 90
+        "TimeToFullGrownMinutes": 2700
       }
     },
     "Tamed_Snapdragon": {
@@ -413,12 +413,12 @@
         "MaxNearbySameType": 3
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 100,
-        "MinDelaySeconds": 300,
-        "MaxDelaySeconds": 900
+        "BaseCooldownMinutes": 3000,
+        "MinDelaySeconds": 9000,
+        "MaxDelaySeconds": 27000
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 190
+        "TimeToFullGrownMinutes": 5700
       }
     },
     "Tamed_Spider": {
@@ -426,12 +426,12 @@
         "MaxNearbySameType": 6
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 65,
-        "MinDelaySeconds": 195,
-        "MaxDelaySeconds": 585
+        "BaseCooldownMinutes": 1950,
+        "MinDelaySeconds": 5850,
+        "MaxDelaySeconds": 17550
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 90
+        "TimeToFullGrownMinutes": 2700
       }
     },
     "Tamed_Spider_Cave": {
@@ -439,12 +439,12 @@
         "MaxNearbySameType": 6
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 70,
-        "MinDelaySeconds": 210,
-        "MaxDelaySeconds": 630
+        "BaseCooldownMinutes": 2100,
+        "MinDelaySeconds": 6300,
+        "MaxDelaySeconds": 18900
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 100
+        "TimeToFullGrownMinutes": 3000
       }
     },
     "Tamed_Tiger_Sabertooth": {
@@ -452,12 +452,12 @@
         "MaxNearbySameType": 3
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 160
+        "TimeToFullGrownMinutes": 4800
       }
     },
     "Tamed_Toad_Rhino": {
@@ -465,12 +465,12 @@
         "MaxNearbySameType": 4
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 80,
-        "MinDelaySeconds": 240,
-        "MaxDelaySeconds": 720
+        "BaseCooldownMinutes": 2400,
+        "MinDelaySeconds": 7200,
+        "MaxDelaySeconds": 21600
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 130
+        "TimeToFullGrownMinutes": 3900
       }
     },
     "Tamed_Toad_Rhino_Magma": {
@@ -478,12 +478,12 @@
         "MaxNearbySameType": 4
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 85,
-        "MinDelaySeconds": 255,
-        "MaxDelaySeconds": 765
+        "BaseCooldownMinutes": 2550,
+        "MinDelaySeconds": 7650,
+        "MaxDelaySeconds": 22950
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 140
+        "TimeToFullGrownMinutes": 4200
       }
     },
     "Tamed_Wolf_Black": {
@@ -491,12 +491,12 @@
         "MaxNearbySameType": 5
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 70,
-        "MinDelaySeconds": 210,
-        "MaxDelaySeconds": 630
+        "BaseCooldownMinutes": 2100,
+        "MinDelaySeconds": 6300,
+        "MaxDelaySeconds": 18900
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 120
+        "TimeToFullGrownMinutes": 3600
       }
     },
     "Tamed_Wolf_White": {
@@ -504,12 +504,12 @@
         "MaxNearbySameType": 5
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 70,
-        "MinDelaySeconds": 210,
-        "MaxDelaySeconds": 630
+        "BaseCooldownMinutes": 2100,
+        "MinDelaySeconds": 6300,
+        "MaxDelaySeconds": 18900
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 120
+        "TimeToFullGrownMinutes": 3600
       }
     },
     "Tamed_Yeti": {
@@ -517,12 +517,12 @@
         "MaxNearbySameType": 2
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 120,
-        "MinDelaySeconds": 360,
-        "MaxDelaySeconds": 1080
+        "BaseCooldownMinutes": 3600,
+        "MinDelaySeconds": 10800,
+        "MaxDelaySeconds": 32400
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 220
+        "TimeToFullGrownMinutes": 6600
       }
     }
   },

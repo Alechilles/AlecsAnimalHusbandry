@@ -92,9 +92,9 @@
     "RequireSameRoleId": true
   },
   "Cooldowns": {
-    "BaseCooldownMinutes": 45,
+    "BaseCooldownMinutes": 1350,
     "MinDelaySeconds": 0,
-    "MaxDelaySeconds": 300
+    "MaxDelaySeconds": 9000
   },
   "PassiveBreeding": {
     "Enabled": true,
@@ -102,7 +102,7 @@
     "Basis": "REAL_TIME"
   },
   "Timing": {
-    "Basis": "WORLD_TIME_SCALED"
+    "Basis": "WORLD_TIME"
   },
   "Gender": {
     "Enabled": true,
@@ -127,7 +127,7 @@
   },
   "OffspringLifecycle": {
     "Enabled": true,
-    "TimeToFullGrownMinutes": 90,
+    "TimeToFullGrownMinutes": 2700,
     "BabyStartScale": 0.8,
     "AdultStartScale": 0.8,
     "AdultSwitchScale": 1.2
@@ -135,16 +135,16 @@
   "RoleOverrides": {
     "Tamed_Bison": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Bison",
             "BabyRoleId": "Tamed_Bison_Calf",
-            "TimeToFullGrownMinutes": 150
+            "TimeToFullGrownMinutes": 4500
           }
         ]
       },
@@ -156,16 +156,16 @@
     },
     "Tamed_Boar": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Boar",
             "BabyRoleId": "Tamed_Boar_Piglet",
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       },
@@ -177,12 +177,12 @@
     },
     "Tamed_Bunny": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 35,
-        "MinDelaySeconds": 105,
-        "MaxDelaySeconds": 315
+        "BaseCooldownMinutes": 1050,
+        "MinDelaySeconds": 3150,
+        "MaxDelaySeconds": 9450
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 50
+        "TimeToFullGrownMinutes": 1500
       },
       "Aging": {
         "AdultToPrimeMinutes": 30,
@@ -192,16 +192,16 @@
     },
     "Tamed_Camel": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 85,
-        "MinDelaySeconds": 255,
-        "MaxDelaySeconds": 765
+        "BaseCooldownMinutes": 2550,
+        "MinDelaySeconds": 7650,
+        "MaxDelaySeconds": 22950
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Camel",
             "BabyRoleId": "Tamed_Camel_Calf",
-            "TimeToFullGrownMinutes": 135
+            "TimeToFullGrownMinutes": 4050
           }
         ]
       },
@@ -213,16 +213,16 @@
     },
     "Tamed_Chicken": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Chicken",
             "BabyRoleId": "Tamed_Chicken_Chick",
-            "TimeToFullGrownMinutes": 60
+            "TimeToFullGrownMinutes": 1800
           }
         ]
       },
@@ -234,16 +234,16 @@
     },
     "Tamed_Chicken_Desert": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Chicken_Desert",
             "BabyRoleId": "Tamed_Chicken_Desert_Chick",
-            "TimeToFullGrownMinutes": 60
+            "TimeToFullGrownMinutes": 1800
           }
         ]
       },
@@ -255,16 +255,16 @@
     },
     "Tamed_Cow": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 100,
-        "MinDelaySeconds": 300,
-        "MaxDelaySeconds": 900
+        "BaseCooldownMinutes": 3000,
+        "MinDelaySeconds": 9000,
+        "MaxDelaySeconds": 27000
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Cow",
             "BabyRoleId": "Tamed_Cow_Calf",
-            "TimeToFullGrownMinutes": 120
+            "TimeToFullGrownMinutes": 3600
           }
         ]
       },
@@ -276,16 +276,16 @@
     },
     "Tamed_Goat": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 80,
-        "MinDelaySeconds": 240,
-        "MaxDelaySeconds": 720
+        "BaseCooldownMinutes": 2400,
+        "MinDelaySeconds": 7200,
+        "MaxDelaySeconds": 21600
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Goat",
             "BabyRoleId": "Tamed_Goat_Kid",
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       },
@@ -297,16 +297,16 @@
     },
     "Tamed_Horse": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Horse",
             "BabyRoleId": "Tamed_Horse_Foal",
-            "TimeToFullGrownMinutes": 150
+            "TimeToFullGrownMinutes": 4500
           }
         ]
       },
@@ -318,12 +318,12 @@
     },
     "Tamed_Mosshorn": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 110,
-        "MinDelaySeconds": 330,
-        "MaxDelaySeconds": 990
+        "BaseCooldownMinutes": 3300,
+        "MinDelaySeconds": 9900,
+        "MaxDelaySeconds": 29700
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 180
+        "TimeToFullGrownMinutes": 5400
       },
       "Aging": {
         "AdultToPrimeMinutes": 90,
@@ -333,12 +333,12 @@
     },
     "Tamed_Mosshorn_Plain": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 110,
-        "MinDelaySeconds": 330,
-        "MaxDelaySeconds": 990
+        "BaseCooldownMinutes": 3300,
+        "MinDelaySeconds": 9900,
+        "MaxDelaySeconds": 29700
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 180
+        "TimeToFullGrownMinutes": 5400
       },
       "Aging": {
         "AdultToPrimeMinutes": 90,
@@ -348,16 +348,16 @@
     },
     "Tamed_Mouflon": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 70,
-        "MinDelaySeconds": 210,
-        "MaxDelaySeconds": 630
+        "BaseCooldownMinutes": 2100,
+        "MinDelaySeconds": 6300,
+        "MaxDelaySeconds": 18900
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Mouflon",
             "BabyRoleId": "Tamed_Mouflon_Lamb",
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       },
@@ -369,16 +369,16 @@
     },
     "Tamed_Pig": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Pig",
             "BabyRoleId": "Tamed_Pig_Piglet",
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       },
@@ -390,16 +390,16 @@
     },
     "Tamed_Pig_Wild": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 65,
-        "MinDelaySeconds": 195,
-        "MaxDelaySeconds": 585
+        "BaseCooldownMinutes": 1950,
+        "MinDelaySeconds": 5850,
+        "MaxDelaySeconds": 17550
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Pig_Wild",
             "BabyRoleId": "Tamed_Pig_Wild_Piglet",
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       },
@@ -411,12 +411,12 @@
     },
     "Tamed_Rabbit": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 35,
-        "MinDelaySeconds": 105,
-        "MaxDelaySeconds": 315
+        "BaseCooldownMinutes": 1050,
+        "MinDelaySeconds": 3150,
+        "MaxDelaySeconds": 9450
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 50
+        "TimeToFullGrownMinutes": 1500
       },
       "Aging": {
         "AdultToPrimeMinutes": 30,
@@ -426,16 +426,16 @@
     },
     "Tamed_Ram": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 70,
-        "MinDelaySeconds": 210,
-        "MaxDelaySeconds": 630
+        "BaseCooldownMinutes": 2100,
+        "MinDelaySeconds": 6300,
+        "MaxDelaySeconds": 18900
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Ram",
             "BabyRoleId": "Tamed_Ram_Lamb",
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       },
@@ -447,16 +447,16 @@
     },
     "Tamed_Sheep": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Sheep",
             "BabyRoleId": "Tamed_Sheep_Lamb",
-            "TimeToFullGrownMinutes": 100
+            "TimeToFullGrownMinutes": 3000
           }
         ]
       },
@@ -468,16 +468,16 @@
     },
     "Tamed_Skrill": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 65,
-        "MinDelaySeconds": 195,
-        "MaxDelaySeconds": 585
+        "BaseCooldownMinutes": 1950,
+        "MinDelaySeconds": 5850,
+        "MaxDelaySeconds": 17550
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Skrill",
             "BabyRoleId": "Tamed_Skrill_Chick",
-            "TimeToFullGrownMinutes": 75
+            "TimeToFullGrownMinutes": 2250
           }
         ]
       },
@@ -489,16 +489,16 @@
     },
     "Tamed_Turkey": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Turkey",
             "BabyRoleId": "Tamed_Turkey_Chick",
-            "TimeToFullGrownMinutes": 80
+            "TimeToFullGrownMinutes": 2400
           }
         ]
       },
@@ -510,16 +510,16 @@
     },
     "Tamed_Warthog": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 65,
-        "MinDelaySeconds": 195,
-        "MaxDelaySeconds": 585
+        "BaseCooldownMinutes": 1950,
+        "MinDelaySeconds": 5850,
+        "MaxDelaySeconds": 17550
       },
       "OffspringLifecycle": {
         "Families": [
           {
             "AdultRoleId": "Tamed_Warthog",
             "BabyRoleId": "Tamed_Warthog_Piglet",
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       },

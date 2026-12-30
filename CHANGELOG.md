@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+Needs Alec's Tamework 6.2.0 or newer.
+
+- Breeding cooldowns and growth times in the breeding configs now count in-game minutes (Tamework's new `WORLD_TIME`), so 60 means one hour on the world clock. The numbers are 30 times larger to match, and breeding and growth take as long as before at Hytale's default day length.
+- Growth now follows the length of the day, as breeding cooldowns already did: on a world with shorter days, babies grow up sooner. Aging times are still real minutes.
+- If you changed breeding cooldowns, delays or growth times in `/tw config open` or an override file, multiply your numbers by 30. Otherwise they run 30 times faster than before. You can also set `Timing.Basis` back to `WORLD_TIME_SCALED`, but then every time in that config must use the old, smaller numbers.
+
 ## 5.0.3 - Beast Taming Feedback - 2026-12-24
 
 - Beasts show their tranquilizer progress above their head. Each slice of the circle is one dart: bright slices still count, dark slices are darts you still need. A heart means the beast has enough tranquilizer but is still above 20% health. A green check means it is asleep and ready for its preferred food.

@@ -112,9 +112,9 @@
     "RequireSameRoleId": true
   },
   "Cooldowns": {
-    "BaseCooldownMinutes": 45,
+    "BaseCooldownMinutes": 1350,
     "MinDelaySeconds": 0,
-    "MaxDelaySeconds": 300
+    "MaxDelaySeconds": 9000
   },
   "PassiveBreeding": {
     "Enabled": true,
@@ -122,7 +122,7 @@
     "Basis": "REAL_TIME"
   },
   "Timing": {
-    "Basis": "WORLD_TIME_SCALED"
+    "Basis": "WORLD_TIME"
   },
   "Gender": {
     "Enabled": true,
@@ -147,7 +147,7 @@
   },
   "OffspringLifecycle": {
     "Enabled": true,
-    "TimeToFullGrownMinutes": 90,
+    "TimeToFullGrownMinutes": 2700,
     "BabyStartScale": 0.8,
     "AdultStartScale": 0.8,
     "AdultSwitchScale": 1.2
@@ -155,42 +155,42 @@
   "RoleOverrides": {
     "Tamed_Antelope": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 75,
-        "MinDelaySeconds": 225,
-        "MaxDelaySeconds": 675
+        "BaseCooldownMinutes": 2250,
+        "MinDelaySeconds": 6750,
+        "MaxDelaySeconds": 20250
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 110
+        "TimeToFullGrownMinutes": 3300
       }
     },
     "Tamed_Armadillo": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 80
+        "TimeToFullGrownMinutes": 2400
       }
     },
     "Tamed_AH_Raccoon": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 50,
-        "MinDelaySeconds": 150,
-        "MaxDelaySeconds": 450
+        "BaseCooldownMinutes": 1500,
+        "MinDelaySeconds": 4500,
+        "MaxDelaySeconds": 13500
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 70
+        "TimeToFullGrownMinutes": 2100
       }
     },
     "Tamed_Crab": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 75,
-        "MinDelaySeconds": 225,
-        "MaxDelaySeconds": 675
+        "BaseCooldownMinutes": 2250,
+        "MinDelaySeconds": 6750,
+        "MaxDelaySeconds": 20250
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 90
+        "TimeToFullGrownMinutes": 2700
       }
     },
     "Deer_Doe": {
@@ -212,7 +212,7 @@
                 "Weight": 1.0
               }
             ],
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       }
@@ -236,7 +236,7 @@
                 "Weight": 1.0
               }
             ],
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       }
@@ -246,9 +246,9 @@
         "RoleCompatibility": "DifferentFamilyRole"
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 80,
-        "MinDelaySeconds": 240,
-        "MaxDelaySeconds": 720
+        "BaseCooldownMinutes": 2400,
+        "MinDelaySeconds": 7200,
+        "MaxDelaySeconds": 21600
       },
       "OffspringLifecycle": {
         "Families": [
@@ -265,7 +265,7 @@
                 "Weight": 1.0
               }
             ],
-            "TimeToFullGrownMinutes": 120
+            "TimeToFullGrownMinutes": 3600
           }
         ]
       }
@@ -275,9 +275,9 @@
         "RoleCompatibility": "DifferentFamilyRole"
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 80,
-        "MinDelaySeconds": 240,
-        "MaxDelaySeconds": 720
+        "BaseCooldownMinutes": 2400,
+        "MinDelaySeconds": 7200,
+        "MaxDelaySeconds": 21600
       },
       "OffspringLifecycle": {
         "Families": [
@@ -294,79 +294,79 @@
                 "Weight": 1.0
               }
             ],
-            "TimeToFullGrownMinutes": 120
+            "TimeToFullGrownMinutes": 3600
           }
         ]
       }
     },
     "Tamed_Bluebird": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 40,
-        "MinDelaySeconds": 120,
-        "MaxDelaySeconds": 360
+        "BaseCooldownMinutes": 1200,
+        "MinDelaySeconds": 3600,
+        "MaxDelaySeconds": 10800
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 45
+        "TimeToFullGrownMinutes": 1350
       }
     },
     "Tamed_Flamingo": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 55,
-        "MinDelaySeconds": 165,
-        "MaxDelaySeconds": 495
+        "BaseCooldownMinutes": 1650,
+        "MinDelaySeconds": 4950,
+        "MaxDelaySeconds": 14850
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 75
+        "TimeToFullGrownMinutes": 2250
       }
     },
     "Tamed_Hatworm": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 40,
-        "MinDelaySeconds": 120,
-        "MaxDelaySeconds": 360
+        "BaseCooldownMinutes": 1200,
+        "MinDelaySeconds": 3600,
+        "MaxDelaySeconds": 10800
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 45
+        "TimeToFullGrownMinutes": 1350
       }
     },
     "Tamed_Horse_Skeleton": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 110,
-        "MinDelaySeconds": 330,
-        "MaxDelaySeconds": 990
+        "BaseCooldownMinutes": 3300,
+        "MinDelaySeconds": 9900,
+        "MaxDelaySeconds": 29700
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 180
+        "TimeToFullGrownMinutes": 5400
       }
     },
     "Tamed_Horse_Skeleton_Armored": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 120,
-        "MinDelaySeconds": 360,
-        "MaxDelaySeconds": 1080
+        "BaseCooldownMinutes": 3600,
+        "MinDelaySeconds": 10800,
+        "MaxDelaySeconds": 32400
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 210
+        "TimeToFullGrownMinutes": 6300
       }
     },
     "Tamed_Lizard_Sand": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 80
+        "TimeToFullGrownMinutes": 2400
       }
     },
     "Tamed_Lobster": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 80,
-        "MinDelaySeconds": 240,
-        "MaxDelaySeconds": 720
+        "BaseCooldownMinutes": 2400,
+        "MinDelaySeconds": 7200,
+        "MaxDelaySeconds": 21600
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 100
+        "TimeToFullGrownMinutes": 3000
       }
     },
     "Moose_Bull": {
@@ -388,7 +388,7 @@
                 "Weight": 1.0
               }
             ],
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       }
@@ -412,7 +412,7 @@
                 "Weight": 1.0
               }
             ],
-            "TimeToFullGrownMinutes": 90
+            "TimeToFullGrownMinutes": 2700
           }
         ]
       }
@@ -422,9 +422,9 @@
         "RoleCompatibility": "DifferentFamilyRole"
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 100,
-        "MinDelaySeconds": 300,
-        "MaxDelaySeconds": 900
+        "BaseCooldownMinutes": 3000,
+        "MinDelaySeconds": 9000,
+        "MaxDelaySeconds": 27000
       },
       "OffspringLifecycle": {
         "Families": [
@@ -441,7 +441,7 @@
                 "Weight": 1.0
               }
             ],
-            "TimeToFullGrownMinutes": 180
+            "TimeToFullGrownMinutes": 5400
           }
         ]
       }
@@ -451,9 +451,9 @@
         "RoleCompatibility": "DifferentFamilyRole"
       },
       "Cooldowns": {
-        "BaseCooldownMinutes": 100,
-        "MinDelaySeconds": 300,
-        "MaxDelaySeconds": 900
+        "BaseCooldownMinutes": 3000,
+        "MinDelaySeconds": 9000,
+        "MaxDelaySeconds": 27000
       },
       "OffspringLifecycle": {
         "Families": [
@@ -470,59 +470,59 @@
                 "Weight": 1.0
               }
             ],
-            "TimeToFullGrownMinutes": 180
+            "TimeToFullGrownMinutes": 5400
           }
         ]
       }
     },
     "Tamed_Penguin": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 55,
-        "MinDelaySeconds": 165,
-        "MaxDelaySeconds": 495
+        "BaseCooldownMinutes": 1650,
+        "MinDelaySeconds": 4950,
+        "MaxDelaySeconds": 14850
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 75
+        "TimeToFullGrownMinutes": 2250
       }
     },
     "Tamed_Spark_Living": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 120,
-        "MinDelaySeconds": 360,
-        "MaxDelaySeconds": 1080
+        "BaseCooldownMinutes": 3600,
+        "MinDelaySeconds": 10800,
+        "MaxDelaySeconds": 32400
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 220
+        "TimeToFullGrownMinutes": 6600
       }
     },
     "Tamed_Tetrabird": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 150
+        "TimeToFullGrownMinutes": 4500
       }
     },
     "Tamed_Tortoise": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 160
+        "TimeToFullGrownMinutes": 4800
       }
     },
     "Tamed_Trillodon": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 110,
-        "MinDelaySeconds": 330,
-        "MaxDelaySeconds": 990
+        "BaseCooldownMinutes": 3300,
+        "MinDelaySeconds": 9900,
+        "MaxDelaySeconds": 29700
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 200
+        "TimeToFullGrownMinutes": 6000
       },
       "Aging": {
         "AdultToPrimeMinutes": 90,
@@ -532,262 +532,262 @@
     },
     "Tamed_Cactee": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 150
+        "TimeToFullGrownMinutes": 4500
       }
     },
     "Tamed_Frog_Blue": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 40,
-        "MinDelaySeconds": 120,
-        "MaxDelaySeconds": 360
+        "BaseCooldownMinutes": 1200,
+        "MinDelaySeconds": 3600,
+        "MaxDelaySeconds": 10800
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 45
+        "TimeToFullGrownMinutes": 1350
       }
     },
     "Tamed_Frog_Green": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 40,
-        "MinDelaySeconds": 120,
-        "MaxDelaySeconds": 360
+        "BaseCooldownMinutes": 1200,
+        "MinDelaySeconds": 3600,
+        "MaxDelaySeconds": 10800
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 45
+        "TimeToFullGrownMinutes": 1350
       }
     },
     "Tamed_Frog_Orange": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 45,
-        "MinDelaySeconds": 135,
-        "MaxDelaySeconds": 405
+        "BaseCooldownMinutes": 1350,
+        "MinDelaySeconds": 4050,
+        "MaxDelaySeconds": 12150
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 50
+        "TimeToFullGrownMinutes": 1500
       }
     },
     "Tamed_Gecko": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 40,
-        "MinDelaySeconds": 120,
-        "MaxDelaySeconds": 360
+        "BaseCooldownMinutes": 1200,
+        "MinDelaySeconds": 3600,
+        "MaxDelaySeconds": 10800
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 45
+        "TimeToFullGrownMinutes": 1350
       }
     },
     "Tamed_Meerkat": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 45,
-        "MinDelaySeconds": 135,
-        "MaxDelaySeconds": 405
+        "BaseCooldownMinutes": 1350,
+        "MinDelaySeconds": 4050,
+        "MaxDelaySeconds": 12150
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 55
+        "TimeToFullGrownMinutes": 1650
       }
     },
     "Tamed_Mouse": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 35,
-        "MinDelaySeconds": 105,
-        "MaxDelaySeconds": 315
+        "BaseCooldownMinutes": 1050,
+        "MinDelaySeconds": 3150,
+        "MaxDelaySeconds": 9450
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 40
+        "TimeToFullGrownMinutes": 1200
       }
     },
     "Tamed_Squirrel": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 40,
-        "MinDelaySeconds": 120,
-        "MaxDelaySeconds": 360
+        "BaseCooldownMinutes": 1200,
+        "MinDelaySeconds": 3600,
+        "MaxDelaySeconds": 10800
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 50
+        "TimeToFullGrownMinutes": 1500
       }
     },
     "Tamed_Snail_Frost": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 140
+        "TimeToFullGrownMinutes": 4200
       }
     },
     "Tamed_Snail_Magma": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 95,
-        "MinDelaySeconds": 285,
-        "MaxDelaySeconds": 855
+        "BaseCooldownMinutes": 2850,
+        "MinDelaySeconds": 8550,
+        "MaxDelaySeconds": 25650
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 150
+        "TimeToFullGrownMinutes": 4500
       }
     },
     "Tamed_Sparrow": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 35,
-        "MinDelaySeconds": 105,
-        "MaxDelaySeconds": 315
+        "BaseCooldownMinutes": 1050,
+        "MinDelaySeconds": 3150,
+        "MaxDelaySeconds": 9450
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 40
+        "TimeToFullGrownMinutes": 1200
       }
     },
     "Tamed_Parrot": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 50,
-        "MinDelaySeconds": 150,
-        "MaxDelaySeconds": 450
+        "BaseCooldownMinutes": 1500,
+        "MinDelaySeconds": 4500,
+        "MaxDelaySeconds": 13500
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 65
+        "TimeToFullGrownMinutes": 1950
       }
     },
     "Tamed_Raven": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 50,
-        "MinDelaySeconds": 150,
-        "MaxDelaySeconds": 450
+        "BaseCooldownMinutes": 1500,
+        "MinDelaySeconds": 4500,
+        "MaxDelaySeconds": 13500
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 65
+        "TimeToFullGrownMinutes": 1950
       }
     },
     "Tamed_Crow": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 45,
-        "MinDelaySeconds": 135,
-        "MaxDelaySeconds": 405
+        "BaseCooldownMinutes": 1350,
+        "MinDelaySeconds": 4050,
+        "MaxDelaySeconds": 12150
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 60
+        "TimeToFullGrownMinutes": 1800
       }
     },
     "Tamed_Finch_Green": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 35,
-        "MinDelaySeconds": 105,
-        "MaxDelaySeconds": 315
+        "BaseCooldownMinutes": 1050,
+        "MinDelaySeconds": 3150,
+        "MaxDelaySeconds": 9450
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 40
+        "TimeToFullGrownMinutes": 1200
       }
     },
     "Tamed_Woodpecker": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 45,
-        "MinDelaySeconds": 135,
-        "MaxDelaySeconds": 405
+        "BaseCooldownMinutes": 1350,
+        "MinDelaySeconds": 4050,
+        "MaxDelaySeconds": 12150
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 55
+        "TimeToFullGrownMinutes": 1650
       }
     },
     "Tamed_Owl_Brown": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 80
+        "TimeToFullGrownMinutes": 2400
       }
     },
     "Tamed_Owl_Snow": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 80
+        "TimeToFullGrownMinutes": 2400
       }
     },
     "Tamed_Bat": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 45,
-        "MinDelaySeconds": 135,
-        "MaxDelaySeconds": 405
+        "BaseCooldownMinutes": 1350,
+        "MinDelaySeconds": 4050,
+        "MaxDelaySeconds": 12150
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 55
+        "TimeToFullGrownMinutes": 1650
       }
     },
     "Tamed_Bat_Ice": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 80
+        "TimeToFullGrownMinutes": 2400
       }
     },
     "Tamed_Pigeon": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 40,
-        "MinDelaySeconds": 120,
-        "MaxDelaySeconds": 360
+        "BaseCooldownMinutes": 1200,
+        "MinDelaySeconds": 3600,
+        "MaxDelaySeconds": 10800
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 45
+        "TimeToFullGrownMinutes": 1350
       }
     },
     "Tamed_Duck": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 50,
-        "MinDelaySeconds": 150,
-        "MaxDelaySeconds": 450
+        "BaseCooldownMinutes": 1500,
+        "MinDelaySeconds": 4500,
+        "MaxDelaySeconds": 13500
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 60
+        "TimeToFullGrownMinutes": 1800
       }
     },
     "Tamed_Archaeopteryx": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 90,
-        "MinDelaySeconds": 270,
-        "MaxDelaySeconds": 810
+        "BaseCooldownMinutes": 2700,
+        "MinDelaySeconds": 8100,
+        "MaxDelaySeconds": 24300
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 140
+        "TimeToFullGrownMinutes": 4200
       }
     },
     "Tamed_Hawk": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 60,
-        "MinDelaySeconds": 180,
-        "MaxDelaySeconds": 540
+        "BaseCooldownMinutes": 1800,
+        "MinDelaySeconds": 5400,
+        "MaxDelaySeconds": 16200
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 85
+        "TimeToFullGrownMinutes": 2550
       }
     },
     "Tamed_Pterodactyl": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 110,
-        "MinDelaySeconds": 330,
-        "MaxDelaySeconds": 990
+        "BaseCooldownMinutes": 3300,
+        "MinDelaySeconds": 9900,
+        "MaxDelaySeconds": 29700
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 200
+        "TimeToFullGrownMinutes": 6000
       }
     },
     "Tamed_Vulture": {
       "Cooldowns": {
-        "BaseCooldownMinutes": 65,
-        "MinDelaySeconds": 195,
-        "MaxDelaySeconds": 585
+        "BaseCooldownMinutes": 1950,
+        "MinDelaySeconds": 5850,
+        "MaxDelaySeconds": 17550
       },
       "OffspringLifecycle": {
-        "TimeToFullGrownMinutes": 90
+        "TimeToFullGrownMinutes": 2700
       }
     }
   },

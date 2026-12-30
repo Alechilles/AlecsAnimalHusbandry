@@ -193,6 +193,8 @@ Older `Tw*Config_AnimalHusbandry_*` asset ids/names are deprecated and were repl
 4. Test one species before broad rollout.
 
 ## Fast Tuning Targets
+- Breeding cooldowns, random delays and growth times are in-game time (`Timing.Basis` is `WORLD_TIME`). 60 minutes is
+  one hour on the world clock, or 2 real minutes at the default day length. Multiply real minutes by 30.
 - Too much breeding: raise BaseCooldownMinutes.
 - Too little breeding: lower cooldown and improve care quality.
 - Growth too slow/fast: tune TimeToFullGrownMinutes per role.

@@ -95,6 +95,9 @@ and captured storage add no progress, and trading preserves age.
 ## Livestock Breeding and Growth Reference
 After breeding, animals will be unable to breed for the duration of their breeding cooldown.
 
+The times in the livestock and beast tables are real minutes at Hytale's default day length. Shorter days make
+cooldowns and growth shorter too. The config files store these times as in-game minutes, which are 30 times larger.
+
 Default livestock pairing/cooldown profile:
 - Base cooldown: **45 minutes**
 - Random delay: **0-300 sec**
